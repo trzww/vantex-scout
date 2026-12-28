@@ -29,12 +29,58 @@ header{height:82px;display:flex;align-items:center;justify-content:space-between
 @media(max-width:850px){.hero{grid-template-columns:1fr;gap:50px;padding:75px 0}.product{max-width:620px;width:100%;margin:auto;transform:none}.statement-in{grid-template-columns:1fr;gap:20px}.flow article{padding:22px 16px}}
 @media(max-width:600px){.wrap{width:calc(100% - 34px)}header{height:70px}.nav{display:none}.nav-cta{padding:10px 12px;font-size:10px}.hero{padding:64px 0 58px;min-height:0;gap:42px}h1{font-size:59px;letter-spacing:-4px}.hero-copy{font-size:13px}.product{padding:12px}.product-heading strong{font-size:20px}.match{grid-template-columns:36px 1fr auto;padding:9px;gap:9px}.avatar{width:36px;height:36px}.section{padding:75px 0}.audiences{grid-template-columns:1fr}.audience{min-height:280px;padding:25px}.flow{grid-template-columns:1fr}.flow article{border-right:0;border-bottom:1px solid #ffffff12;padding:22px 5px}.flow article:last-child{border:0}.flow h3{margin:15px 0 6px}.closing{padding:75px 0}.closing h2{letter-spacing:-2.7px}.ticker-in{font-size:8px}}
 
-.signup-overlay[hidden]{display:none!important}.signup-overlay{position:fixed;inset:0;z-index:1000;background:#000c;backdrop-filter:blur(12px);display:grid;place-items:center;padding:18px;overflow:auto}
-.signup-panel{width:min(100%,510px);max-height:calc(100vh - 36px);overflow:auto;background:linear-gradient(145deg,#1b191c,#101012);border:1px solid #65404a;border-radius:9px;padding:26px;box-shadow:0 30px 100px #000b}
-.signup-head{display:flex;justify-content:space-between;gap:15px;align-items:start}.signup-head h2{font-size:28px;letter-spacing:-1px;margin:8px 0}.signup-head p{color:#aaa2a2;font-size:12px;margin:0 0 20px}.signup-close{border:1px solid #4a4144;background:#181518;color:#eee;border-radius:4px;padding:7px 11px;cursor:pointer}
-.signup-roles{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:18px 0}.signup-role{border:1px solid #484044;background:#141315;color:#aaa;padding:13px;border-radius:5px;text-align:left;cursor:pointer}.signup-role strong{display:block;color:#eee;font-size:12px}.signup-role small{display:block;margin-top:3px;font-size:10px}.signup-role[aria-pressed=true]{border-color:#c14a59;background:#54212b;color:#f3d8da}
-.signup-fields{display:grid;gap:12px}.signup-fields label{display:grid;gap:6px;color:#bcb4b3;font-size:11px}.signup-fields input,.signup-fields select{width:100%;padding:12px;border:1px solid #3b3538;background:#0c0b0d;color:#f4f1ed;border-radius:4px;font:inherit;outline:none}.signup-fields input:focus,.signup-fields select:focus{border-color:#c14a59}.signup-submit{width:100%;margin-top:17px;border:1px solid #c34654;background:#b83243;color:white;padding:13px;border-radius:4px;font-weight:800;cursor:pointer}.signup-status{font-size:11px;line-height:1.6;color:#e8b9bd;min-height:18px;margin-top:12px}.signup-switch{margin-top:15px;text-align:center;color:#aaa;font-size:11px}.signup-switch button{border:0;background:none;color:#f0a3aa;text-decoration:underline;cursor:pointer;font:inherit}.signup-legal{margin-top:14px;color:#777;font-size:9px;line-height:1.5}
-@media(max-width:520px){.signup-panel{padding:20px}.signup-roles{gap:6px}.signup-role{padding:10px}}
+
+/* VANTEX account experience */
+.signup-overlay[hidden]{display:none!important}
+.signup-overlay{position:fixed;inset:0;z-index:1000;display:grid;grid-template-columns:minmax(300px,.92fr) minmax(480px,1.08fr);background:#0b0b0c;overflow:auto}
+.signup-story{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:space-between;padding:42px clamp(28px,5vw,76px);min-height:100vh;overflow:hidden;border-right:1px solid #ffffff13;background:radial-gradient(ellipse at 20% 65%,#501a25 0,transparent 55%),linear-gradient(145deg,#171316,#0d0c0e 72%)}
+.signup-story:after{content:"";position:absolute;z-index:-1;width:520px;height:520px;right:-250px;bottom:-230px;border:1px solid #d45d6b35;transform:rotate(45deg);box-shadow:0 0 0 38px #d45d6b08,0 0 0 76px #d45d6b06}
+.signup-brand{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:850;letter-spacing:4px}
+.signup-brand .mark{flex:none}
+.signup-story-copy{max-width:480px;margin:70px 0}
+.signup-eyebrow{font-size:10px;letter-spacing:2.5px;color:#e17b85;text-transform:uppercase;font-weight:800}
+.signup-story h2{font-size:clamp(42px,5.2vw,72px);line-height:.98;letter-spacing:-4px;margin:20px 0}
+.signup-story h2 span{color:#e36a77}
+.signup-story-copy>p{max-width:390px;color:#b5acad;font-size:14px;line-height:1.85}
+.signup-points{display:grid;gap:15px;margin-top:36px}
+.signup-point{display:flex;align-items:center;gap:12px;color:#ddd4d2;font-size:12px}
+.signup-point i{width:25px;height:25px;display:grid;place-items:center;border:1px solid #86404a;border-radius:50%;color:#ed9aa1;font-style:normal;font-size:11px}
+.signup-story-foot{color:#81797a;font-size:10px;letter-spacing:1px}
+.signup-main{display:flex;justify-content:center;align-items:center;min-height:100vh;padding:38px clamp(24px,5vw,76px);background:radial-gradient(ellipse at 100% 0%,#29141a 0,transparent 38%),#0c0c0e}
+.signup-content{width:min(100%,570px);margin:auto}
+.signup-topline{display:flex;justify-content:space-between;align-items:center;margin-bottom:52px}
+.signup-back{border:0;background:transparent;color:#a9a0a1;font:inherit;font-size:11px;cursor:pointer;padding:8px 0}
+.signup-back:hover{color:white}
+.signup-topline span{font-size:9px;letter-spacing:1.5px;color:#827a7c}
+.signup-heading .kicker{font-size:9px}
+.signup-heading h1{font-size:clamp(34px,4vw,47px);line-height:1.05;letter-spacing:-2.4px;margin:15px 0 9px}
+.signup-heading p{margin:0;color:#a9a1a2;font-size:12px;line-height:1.7}
+.signup-roles{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin:29px 0 25px}
+.signup-role{position:relative;display:flex;align-items:flex-start;gap:12px;min-height:84px;padding:15px;border:1px solid #373236;background:#141315;color:#aaa2a3;border-radius:5px;text-align:left;cursor:pointer;transition:border-color .2s,background .2s}
+.signup-role:hover{border-color:#80505a}
+.signup-role[aria-pressed=true]{border-color:#b84a58;background:linear-gradient(135deg,#4b1c27,#1b1519);box-shadow:inset 0 0 0 1px #b84a5833}
+.signup-role .role-icon{flex:none;width:32px;height:32px;display:grid;place-items:center;border:1px solid #4d3a3e;border-radius:4px;color:#ed9aa1;font-size:15px}
+.signup-role strong{display:block;color:#f1e9e6;font-size:12px;font-weight:750;margin:1px 0 4px}
+.signup-role small{display:block;color:#9c9294;font-size:9px;line-height:1.45}
+.signup-role .role-check{position:absolute;right:11px;top:11px;width:14px;height:14px;border:1px solid #66565a;border-radius:50%}
+.signup-role[aria-pressed=true] .role-check{border-color:#e77b86;background:#e77b86;box-shadow:inset 0 0 0 3px #35151d}
+.signup-fields{display:grid;grid-template-columns:1fr 1fr;gap:15px 13px}
+.signup-fields label{display:grid;gap:7px;color:#c3babb;font-size:10px;font-weight:650;letter-spacing:.2px}
+.signup-fields label:nth-child(1),.signup-fields label:nth-child(2){grid-column:span 1}
+.signup-fields input,.signup-fields select{width:100%;height:45px;padding:0 13px;border:1px solid #373236;background:#111012;color:#f4efec;border-radius:4px;font:12px inherit;outline:none;transition:border-color .2s,background .2s}
+.signup-fields input::placeholder{color:#686164}
+.signup-fields input:focus,.signup-fields select:focus{border-color:#bd5964;background:#171316}
+.signup-submit{width:100%;height:48px;margin-top:21px;border:1px solid #d05b67;background:linear-gradient(110deg,#9d293a,#c44453);color:white;border-radius:4px;font-size:12px;font-weight:800;letter-spacing:.3px;cursor:pointer;transition:filter .2s,transform .2s}
+.signup-submit:hover{filter:brightness(1.12);transform:translateY(-1px)}
+.signup-submit:disabled{opacity:.65;cursor:wait;transform:none}
+.signup-status{font-size:11px;line-height:1.65;color:#edabb0;min-height:20px;margin-top:10px}
+.signup-switch{margin-top:13px;text-align:center;color:#958d8e;font-size:11px}
+.signup-switch button{border:0;background:none;color:#f09ba3;text-decoration:none;cursor:pointer;font:inherit;font-weight:700;padding:4px}
+.signup-switch button:hover{text-decoration:underline}
+.signup-legal{margin:24px 0 0;padding-top:17px;border-top:1px solid #ffffff12;color:#716a6c;font-size:9px;line-height:1.7}
+@media(max-width:900px){.signup-overlay{grid-template-columns:minmax(260px,.75fr) minmax(430px,1.25fr)}.signup-story{padding:32px 26px}.signup-main{padding:30px 28px}.signup-story h2{font-size:48px;letter-spacing:-3px}.signup-topline{margin-bottom:35px}}
+@media(max-width:680px){.signup-overlay{display:block}.signup-story{min-height:auto;padding:20px 22px 22px;border-right:0;border-bottom:1px solid #ffffff13}.signup-story-copy{margin:35px 0 8px}.signup-story h2{font-size:37px;letter-spacing:-2px;margin:10px 0}.signup-story-copy>p,.signup-points,.signup-story-foot{display:none}.signup-main{min-height:calc(100vh - 130px);padding:25px 22px 35px}.signup-topline{margin-bottom:25px}.signup-content{max-width:520px}.signup-heading h1{font-size:35px}.signup-roles{margin:22px 0}.signup-role{min-height:78px;padding:12px 10px;gap:8px}.signup-fields{grid-template-columns:1fr;gap:12px}.signup-fields label{grid-column:1!important}.signup-fields input,.signup-fields select{height:46px}.signup-legal{margin-top:18px}}
+@media(prefers-reduced-motion:reduce){.signup-role,.signup-submit,.signup-fields input,.signup-fields select{transition:none}}
 </style>
 </head>
 <body>
@@ -105,24 +151,42 @@ header{height:82px;display:flex;align-items:center;justify-content:space-between
 <section class="wrap closing" id="pilot"><div class="kicker" style="justify-content:center">VANTEX · QATAR PILOT</div><h2>Your next partnership starts with a connection.</h2><p>We’re preparing the first VANTEX partnerships. Whether you represent a brand or create content, there’s a place for you in the network.</p><button class="btn" type="button" data-open-signup>Join the network <span>↗</span></button></section>
 </main>
 
+
 <div class="signup-overlay" id="signup-overlay" hidden>
- <section class="signup-panel" role="dialog" aria-modal="true" aria-labelledby="signup-title">
-  <div class="signup-head"><div><div class="kicker">VANTEX / JOIN THE NETWORK</div><h2 id="signup-title">Create your account.</h2><p id="signup-subtitle">A few details to get your profile started. You can add more later.</p></div><button class="signup-close" type="button" id="signup-close" aria-label="Close">✕</button></div>
-  <div class="signup-roles" id="signup-roles">
-   <button type="button" class="signup-role" data-account-type="brand" aria-pressed="true"><strong>I'm a brand</strong><small>Find creators and launch campaigns</small></button>
-   <button type="button" class="signup-role" data-account-type="promoter" aria-pressed="false"><strong>I'm a creator / promoter</strong><small>Showcase your work and find campaigns</small></button>
+ <aside class="signup-story">
+  <a class="signup-brand" href="/" aria-label="VANTEX home"><span class="mark" aria-hidden="true"></span><span>VANTEX</span></a>
+  <div class="signup-story-copy">
+   <div class="signup-eyebrow">THE PARTNERSHIP MARKETPLACE</div>
+   <h2>Make the right<br><span>connections.</span></h2>
+   <p>One network for ambitious brands and the creators who help them grow. Start with a profile. Build partnerships that move people.</p>
+   <div class="signup-points"><div class="signup-point"><i>01</i> Meet relevant people, not random contacts.</div><div class="signup-point"><i>02</i> Keep campaign expectations clear.</div><div class="signup-point"><i>03</i> Build partnerships that last.</div></div>
   </div>
-  <form id="signup-form"><div class="signup-fields">
-   <label>Your name<input name="full_name" autocomplete="name" placeholder="Full name" required maxlength="90"></label>
-   <label id="org-field">Brand or business name<input name="organization_name" autocomplete="organization" placeholder="Business name" maxlength="120"></label>
-   <label id="social-field" hidden>Instagram username (optional)<input name="instagram_handle" placeholder="@yourhandle" maxlength="80"></label>
-   <label id="category-field">What industry are you in?<select name="category"><option value="">Choose an industry (optional)</option><option>Food & hospitality</option><option>Fashion & beauty</option><option>Automotive</option><option>Retail & shopping</option><option>Fitness & wellness</option><option>Travel & experiences</option><option>Other</option></select></label>
-   <label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="254"></label>
-   <label>Password<input name="password" type="password" autocomplete="new-password" placeholder="At least 8 characters" required minlength="8"></label>
-  </div><button class="signup-submit" id="signup-submit" type="submit">Create account</button><div class="signup-status" id="signup-status" role="status" aria-live="polite"></div></form>
-  <div class="signup-switch" id="signup-switch">Already have an account? <button type="button" id="switch-auth">Sign in</button></div>
-  <p class="signup-legal">By joining, you agree to use accurate information. VANTEX will use these details to create and manage your marketplace profile.</p>
- </section>
+  <div class="signup-story-foot">VANTEX · STARTING IN QATAR</div>
+ </aside>
+ <main class="signup-main">
+  <div class="signup-content">
+   <div class="signup-topline"><button class="signup-back" type="button" id="signup-close">← Back to VANTEX</button><span>SECURE ACCOUNT ACCESS</span></div>
+   <div class="signup-heading"><div class="kicker">JOIN THE NETWORK</div><h1 id="signup-title">Create your account</h1><p id="signup-subtitle">Choose how you'll use VANTEX. You can complete your profile later.</p></div>
+   <div class="signup-roles" id="signup-roles">
+    <button type="button" class="signup-role" data-account-type="brand" aria-pressed="true"><span class="role-icon">▧</span><span><strong>I'm a brand</strong><small>Find creators and grow your business.</small></span><i class="role-check"></i></button>
+    <button type="button" class="signup-role" data-account-type="promoter" aria-pressed="false"><span class="role-icon">✳</span><span><strong>I'm a creator / promoter</strong><small>Showcase your work and find campaigns.</small></span><i class="role-check"></i></button>
+   </div>
+   <form id="signup-form">
+    <div class="signup-fields">
+     <label id="name-field">Full name<input name="full_name" autocomplete="name" placeholder="Your full name" required maxlength="90"></label>
+     <label id="org-field">Business name<input name="organization_name" autocomplete="organization" placeholder="Your company or brand" maxlength="120"></label>
+     <label id="social-field" hidden>Instagram username<input name="instagram_handle" placeholder="@yourhandle (optional)" maxlength="80"></label>
+     <label id="category-field">Industry<select name="category"><option value="">Select an industry (optional)</option><option>Food & hospitality</option><option>Fashion & beauty</option><option>Automotive</option><option>Retail & shopping</option><option>Fitness & wellness</option><option>Travel & experiences</option><option>Other</option></select></label>
+     <label id="email-field">Email address<input name="email" type="email" autocomplete="email" placeholder="name@example.com" required maxlength="254"></label>
+     <label id="password-field">Password<input name="password" type="password" autocomplete="new-password" placeholder="At least 8 characters" required minlength="8"></label>
+    </div>
+    <button class="signup-submit" id="signup-submit" type="submit">Create account <span aria-hidden="true">↗</span></button>
+    <div class="signup-status" id="signup-status" role="status" aria-live="polite"></div>
+   </form>
+   <div class="signup-switch" id="signup-switch">Already have an account? <button type="button" id="switch-auth">Sign in</button></div>
+   <p class="signup-legal">By continuing, you agree to provide accurate information. Your account details are used to create and manage your VANTEX marketplace profile.</p>
+  </div>
+ </main>
 </div>
 <footer class="foot"><div class="wrap foot-in"><div><strong>VANTEX</strong><div>Make attention count.</div></div><div>© 2026 VANTEX. All rights reserved.</div></div></footer>
 <script>
@@ -222,7 +286,74 @@ header{height:82px;display:flex;align-items:center;justify-content:space-between
 })();
 </script>
 
+
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+(() => {
+ const SUPABASE_URL='https://wtsnxegrnonnbpppulve.supabase.co';
+ const SUPABASE_KEY='sb_publishable_HjexlNbAwhwybgddJAuV4w_gATIkRyM';
+ const overlay=document.getElementById('signup-overlay'),form=document.getElementById('signup-form');
+ if(!overlay||!form||!window.supabase)return;
+ const client=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
+ const roles=[...document.querySelectorAll('[data-account-type]')],status=document.getElementById('signup-status'),submit=document.getElementById('signup-submit');
+ const org=document.getElementById('org-field'),social=document.getElementById('social-field'),category=document.getElementById('category-field');
+ const nameField=document.getElementById('name-field'),emailField=document.getElementById('email-field'),passwordField=document.getElementById('password-field');
+ let accountType='brand',mode='signup';
+ function setRole(role){
+  accountType=role;
+  roles.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.accountType===role)));
+  org.hidden=role!=='brand';social.hidden=role!=='promoter';
+  org.querySelector('input').required=role==='brand';
+  category.querySelector('select').setAttribute('aria-label',role==='brand'?'Industry':'Creator category');
+ }
+ function open(role){
+  mode='signup';setRole(role||'brand');updateMode();overlay.hidden=false;document.body.style.overflow='hidden';
+  history.replaceState(null,'',location.pathname+location.search+'#join');
+  setTimeout(()=>form.querySelector('[name="full_name"]').focus(),50);
+ }
+ function close(){
+  overlay.hidden=true;document.body.style.overflow='';
+  history.replaceState(null,'',location.pathname+location.search);
+ }
+ function updateMode(){
+  const signup=mode==='signup';
+  document.getElementById('signup-title').textContent=signup?'Create your account':'Welcome back';
+  document.getElementById('signup-subtitle').textContent=signup?'Choose how you’ll use VANTEX. You can complete your profile later.':'Sign in to continue to your VANTEX account.';
+  document.getElementById('signup-roles').hidden=!signup;
+  nameField.hidden=!signup;org.hidden=!signup||accountType!=='brand';social.hidden=!signup||accountType!=='promoter';category.hidden=!signup;
+  nameField.querySelector('input').required=signup;
+  org.querySelector('input').required=signup&&accountType==='brand';
+  emailField.querySelector('input').autocomplete=signup?'email':'username';
+  passwordField.querySelector('input').autocomplete=signup?'new-password':'current-password';
+  submit.innerHTML=signup?'Create account <span aria-hidden="true">↗</span>':'Sign in <span aria-hidden="true">↗</span>';
+  document.getElementById('signup-switch').innerHTML=signup?'Already have an account? <button type="button" id="switch-auth">Sign in</button>':'New to VANTEX? <button type="button" id="switch-auth">Create an account</button>';
+  document.getElementById('switch-auth').addEventListener('click',()=>{mode=signup?'signin':'signup';status.textContent='';updateMode();});
+ }
+ document.querySelectorAll('[data-open-signup]').forEach(b=>b.addEventListener('click',()=>open(b.dataset.role||'brand')));
+ roles.forEach(b=>b.addEventListener('click',()=>setRole(b.dataset.accountType)));
+ document.getElementById('signup-close').addEventListener('click',close);
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!overlay.hidden)close();});
+ form.addEventListener('submit',async e=>{
+  e.preventDefault();status.textContent='';submit.disabled=true;
+  const fd=new FormData(form),email=String(fd.get('email')||'').trim(),password=String(fd.get('password')||'');
+  try{
+   if(mode==='signup'){
+    const {data,error}=await client.auth.signUp({email,password,options:{emailRedirectTo:location.origin+'/',data:{account_type:accountType,full_name:String(fd.get('full_name')||'').trim(),organization_name:String(fd.get('organization_name')||'').trim(),instagram_handle:String(fd.get('instagram_handle')||'').trim().replace(/^@/,''),category:String(fd.get('category')||'')}}});
+    if(error)throw error;
+    if(data.session){status.textContent='Your account is ready. You are signed in.';setTimeout(close,1400);}
+    else{status.textContent='Check your inbox for a confirmation email. Once confirmed, sign in here.';form.reset();}
+   }else{
+    const {error}=await client.auth.signInWithPassword({email,password});if(error)throw error;
+    status.textContent='You are signed in. Your VANTEX account is connected.';setTimeout(close,1400);
+   }
+  }catch(err){status.textContent=err.message||'Something went wrong. Please try again.';}
+  finally{submit.disabled=false;submit.innerHTML=mode==='signup'?'Create account <span aria-hidden="true">↗</span>':'Sign in <span aria-hidden="true">↗</span>';}
+ });
+ document.getElementById('signup-close').addEventListener('click',close);
+ setRole('brand');updateMode();
+ if(location.hash==='#join')open('brand');
+})();
+</script>
 <script>
 (() => {
  const SUPABASE_URL='https://wtsnxegrnonnbpppulve.supabase.co';
