@@ -68,6 +68,20 @@ header{height:82px;display:flex;align-items:center;justify-content:space-between
   <p class="directory-note">PUBLIC CREATOR LEADS · These profiles are publicly discoverable accounts, not VANTEX members or VANTEX-endorsed creators. Handles, content, audience fit and collaboration availability should be checked directly before making an offer. VANTEX has not contacted these creators.</p>
  </div>
 </section>
+<section class="creator-directory" id="campaign-directory" hidden aria-live="polite">
+ <div class="wrap">
+  <div class="directory-head"><div><div class="kicker">VANTEX / CAMPAIGN EXPLORER</div><h2 id="campaign-directory-title">Campaign brief</h2><p id="campaign-directory-subtitle">Explore the campaign scope, deliverables and requirements.</p></div><button type="button" class="directory-back" data-back="campaign">← Back to preview</button></div>
+  <div class="directory-grid" id="campaign-directory-grid"></div>
+  <p class="directory-note">ILLUSTRATIVE CONCEPT CAMPAIGNS · These are sample briefs to demonstrate how VANTEX campaigns could work. They are not live paid offers and are not issued by real brands.</p>
+ </div>
+</section>
+<section class="creator-directory" id="matches-directory" hidden aria-live="polite">
+ <div class="wrap">
+  <div class="directory-head"><div><div class="kicker">VANTEX / MATCH EXPLORER</div><h2 id="matches-directory-title">Suggested partnership</h2><p id="matches-directory-subtitle">See why a creator and campaign could be a relevant fit.</p></div><button type="button" class="directory-back" data-back="matches">← Back to preview</button></div>
+  <div class="directory-grid" id="matches-directory-grid"></div>
+  <p class="directory-note">ILLUSTRATIVE MATCHES · These are example recommendations for the product concept, not verified matches, confirmed partnerships, or accepted campaign offers.</p>
+ </div>
+</section>
 <div class="ticker"><div class="wrap ticker-in"><strong>VANTEX / BUILT FOR PARTNERSHIPS</strong><span>Brands</span><span>Creators</span><span>Promoters</span><span>Campaigns</span><span>Qatar · First market</span></div></div>
 <section class="wrap section" id="marketplace">
 <div class="section-head"><div class="kicker">One network. Two sides.</div><h2>Where brands meet the people who move them.</h2><p>Not another directory. A partnership network designed to make discovery, agreements, and campaign delivery clearer for everyone involved.</p></div>
@@ -100,7 +114,36 @@ header{height:82px;display:flex;align-items:center;justify-content:space-between
   tabs.forEach(tab=>{const active=tab.dataset.tab===name;tab.setAttribute('aria-selected',String(active));tab.tabIndex=active?0:-1;});
   const active=tabs.find(tab=>tab.dataset.tab===name);panel.setAttribute('aria-labelledby',active.id);
   title.textContent=view.title;subtitle.textContent=view.subtitle;footLeft.textContent=view.foot[0];footRight.textContent=view.foot[1];
-  panel.innerHTML=view.rows.map((row,i)=>'<button type="button" class="match category" data-row="'+i+'" aria-pressed="false"><span class="avatar">'+row[0]+'</span><span><b>'+row[1]+'</b><small>'+row[2]+'</small></span><span class="score">'+row[3]+'<small>'+row[4]+'</small></span></button>').join('')+(name==='creators'?'<div class="category-detail" id="category-detail" aria-live="polite"><strong>Choose a creator category</strong><p>Select any category above to explore the kind of creator profile and brand collaborations VANTEX is designed to support.</p><div class="detail-tags">NICHE · CONTENT STYLE · AUDIENCE · COLLABORATIONS</div></div>':'');
+  panel.innerHTML=view.rows.map((row,i)=>'<button type="button" class="match category" data-row="'+i+'" aria-pressed="false"><span class="avatar">'+row[0]+'</span><span><b>'+row[1]+'</b><small>'+row[2]+'</small></span><span class="score">'+row[3]+'<small>'+row[4]+'</small></span></button>').join('')+(name==='creators'?'<div class="category-detail" id="category-detail" aria-live="polite"><strong>Choose a creator category</strong><p>Select any category above to explore public creator profiles and direct contact links.</p><div class="detail-tags">NICHE · CONTENT STYLE · AUDIENCE · COLLABORATIONS</div></div>':name==='campaigns'?'<div class="category-detail"><strong>Explore a campaign brief</strong><p>Select a sample campaign above to open its full brief, deliverables, audience and requirements.</p><div class="detail-tags">BRIEF · DELIVERABLES · TIMELINE · REQUIREMENTS</div></div>':'<div class="category-detail"><strong>Explore a suggested match</strong><p>Select a sample match above to see the fit rationale and what both sides would need to confirm.</p><div class="detail-tags">BRAND GOAL · CREATOR FIT · NEXT STEPS</div></div>');
+  if(name==='campaigns'||name==='matches'){
+   const sampleCampaigns=[
+    {title:'New menu launch',brand:'Illustrative restaurant brand',goal:'Introduce a new menu to people who discover places through local food content.',deliverables:['1 short-form video (Reel or TikTok)','3 story frames with a clear call to action','Visit and content approval before publishing'],audience:'Doha residents interested in dining, cafés and new openings',timing:'Example 2-week campaign window',requirements:'Creator shares recent food content examples, audience location insights and proposed fee.'},
+    {title:'Summer collection',brand:'Illustrative fashion label',goal:'Build awareness for a seasonal clothing collection through authentic style content.',deliverables:['1 styling Reel','2 story frames tagging the brand','Usage rights and posting dates agreed in writing'],audience:'Fashion and lifestyle audience in Qatar',timing:'Example 10-day campaign window',requirements:'Creator shares style portfolio, audience demographics and rate card.'},
+    {title:'Weekend experience',brand:'Illustrative hospitality experience',goal:'Showcase a local activity or destination and encourage people to learn more.',deliverables:['1 experience review video','3 story frames documenting the visit','Location tag and agreed booking CTA'],audience:'People in Qatar looking for things to do and local experiences',timing:'Example 3-week campaign window',requirements:'Creator confirms availability, visit details and deliverable fee.'}
+   ];
+   const sampleMatches=[
+    {title:'Food creator × new menu launch',brand:'Illustrative restaurant campaign',creator:'Food & lifestyle creator',fit:'The creator regularly makes food discovery content, while the campaign needs a local audience interested in trying new places.',signals:['Niche relevance: food and dining','Content fit: short-form reviews and Reels','Location fit: Qatar-focused audience'],confirm:'Check audience location, recent engagement, content quality, availability and the creator’s quoted fee before making an offer.'},
+    {title:'Style creator × summer collection',brand:'Illustrative fashion campaign',creator:'Style & culture creator',fit:'A visual fashion storyteller could present the collection in a way that feels native to their existing content.',signals:['Niche relevance: style and fashion','Content fit: outfit styling and social storytelling','Audience fit: fashion-interested community'],confirm:'Review recent fashion work, audience demographics, brand suitability, usage rights and pricing.'},
+    {title:'Local guide × weekend experience',brand:'Illustrative local-experience campaign',creator:'Local experiences creator',fit:'A creator who shares places and activities could help people discover the experience and understand what to expect.',signals:['Niche relevance: local discovery','Content fit: reviews, Reels and recommendations','Location fit: Qatar-based experiences'],confirm:'Verify the creator’s local reach, visit availability, deliverables, disclosure requirements and fee.'}
+   ];
+   const section=document.getElementById(name==='campaigns'?'campaign-directory':'matches-directory');
+   const grid=document.getElementById(name==='campaigns'?'campaign-directory-grid':'matches-directory-grid');
+   const sectionTitle=document.getElementById(name==='campaigns'?'campaign-directory-title':'matches-directory-title');
+   const sectionSubtitle=document.getElementById(name==='campaigns'?'campaign-directory-subtitle':'matches-directory-subtitle');
+   panel.querySelectorAll('.category').forEach(button=>button.addEventListener('click',()=>{
+    panel.querySelectorAll('.category').forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
+    const index=Number(button.dataset.row);
+    if(name==='campaigns'){
+     const item=sampleCampaigns[index];sectionTitle.textContent=item.title;sectionSubtitle.textContent=item.goal;
+     grid.innerHTML='<article class="creator-card"><div class="creator-top"><div class="creator-avatar">01</div><span class="creator-tag">SAMPLE CAMPAIGN BRIEF</span></div><h3>Campaign objective</h3><p>'+item.goal+'</p><h3>Brand</h3><p>'+item.brand+'</p></article><article class="creator-card"><div class="creator-top"><div class="creator-avatar">02</div><span class="creator-tag">DELIVERABLES</span></div><h3>What is expected</h3><p>'+item.deliverables.map(x=>'• '+x).join('<br>')+'</p><h3>Audience</h3><p>'+item.audience+'</p></article><article class="creator-card"><div class="creator-top"><div class="creator-avatar">03</div><span class="creator-tag">CAMPAIGN DETAILS</span></div><h3>Example timeline</h3><p>'+item.timing+'</p><h3>Creator requirements</h3><p>'+item.requirements+'</p></article>';
+    }else{
+     const item=sampleMatches[index];sectionTitle.textContent=item.title;sectionSubtitle.textContent=item.fit;
+     grid.innerHTML='<article class="creator-card"><div class="creator-top"><div class="creator-avatar">B</div><span class="creator-tag">BRAND SIDE</span></div><h3>'+item.brand+'</h3><p>Campaign goal and deliverables would be confirmed by the brand before a real match is recommended.</p></article><article class="creator-card"><div class="creator-top"><div class="creator-avatar">C</div><span class="creator-tag">CREATOR SIDE</span></div><h3>'+item.creator+'</h3><p>A potential creator profile selected for the campaign category. No specific creator has been confirmed for this sample.</p></article><article class="creator-card"><div class="creator-top"><div class="creator-avatar">✓</div><span class="creator-tag">WHY IT COULD FIT</span></div><h3>Match signals</h3><p>'+item.signals.map(x=>'• '+x).join('<br>')+'</p><h3>Before confirming</h3><p>'+item.confirm+'</p></article>';
+    }
+    section.hidden=false;section.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'','#'+section.id);
+   }));
+   section.querySelector('[data-back]').addEventListener('click',()=>{section.hidden=true;history.replaceState(null,'',location.pathname+location.search);card.scrollIntoView({behavior:'smooth',block:'center'});});
+  }
   if(name==='creators'){
     const categories=[
     {title:'Food & lifestyle',description:'Restaurant discoveries, food reviews, café visits and everyday lifestyle content.',tag:'FOOD · CAFÉS · LIFESTYLE',creators:[
