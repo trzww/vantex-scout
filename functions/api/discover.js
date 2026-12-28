@@ -14,8 +14,7 @@ export async function onRequestGet({ request }) {
     beauty: [
       `nwr["shop"="beauty"]${bounds};`,
       `nwr["shop"="hairdresser"]${bounds};`,
-      `nwr["shop"=" kosmetics"]${bounds};`,
-      `nwr["amenity"="美容"]${bounds};`
+      `nwr["shop"="cosmetics"]${bounds};`
     ],
     automotive: [
       `nwr["shop"="car"]${bounds};`,
