@@ -148,6 +148,26 @@ h1 span{color:#ef7d87}
 @media(max-width:900px){.product{transform:none!important;transition:box-shadow .2s ease}.hero{min-height:0}}
 @media(max-width:600px){h1{letter-spacing:-1.7px}.section h2{letter-spacing:-.9px}.product{border-radius:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.product,.reveal,.creator-card,.audience{transition:none!important;transform:none!important}.reveal{opacity:1}}
+
+/* VANTEX — blended palette refinement. Color styling only. */
+:root{--accent:#c94d5c;--ink:#f7f5f5;--muted:#aaa6aa;--line:#30272c;--soft:#151115}
+html,body{background:radial-gradient(ellipse at 78% 8%,#241116 0%,#100c10 38%,#08090b 76%);background-attachment:fixed}
+header,.section,.closing,.foot{background:linear-gradient(115deg,#08090b 0%,#100c10 58%,#160d12 100%)}
+.kicker,h1 span,.statement blockquote span,.statement .kicker,.signup-eyebrow,.signup-story h2 span{color:#e17b83}
+.product{background-image:radial-gradient(circle at var(--mx,50%) var(--my,40%),#fff 0%,#fff9f8 48%,#f0e9eb 100%);border-color:#f4edef}
+.product-tabs{background:linear-gradient(110deg,#f0edef,#e8e8eb)}
+.product-tab[aria-selected=true]{background:linear-gradient(135deg,#fff,#f8f1f2);color:#282126}
+.pill,.avatar,.creator-avatar{background:linear-gradient(135deg,#fbecee,#f4e4e8);color:#a83b4a}
+.match:hover{border-color:#d7a0a7;box-shadow:0 7px 18px #8c3b4a14}
+.creator-directory,.statement{background:linear-gradient(115deg,#100d11 0%,#171015 55%,#1d1016 100%)}
+.ticker{background:linear-gradient(90deg,#0c0d10,#171015,#0c0d10)}
+.audience,.creator-card{background:linear-gradient(145deg,#fff 0%,#fbf8f8 68%,#f5edef 100%);border-color:#eee5e8}
+.audience .num,.flow .n,.creator-tag,.creator-handle,.category-detail .detail-tags{color:#b84b59}
+.signup-overlay{background:linear-gradient(115deg,#0c0b0e,#1b1016)}
+.signup-story{background:linear-gradient(145deg,#100d11 0%,#1b1016 60%,#241118 100%)}
+.signup-main{background:linear-gradient(145deg,#fff 0%,#fff 70%,#f8f1f3 100%)}
+.signup-role[aria-pressed=true]{background:linear-gradient(135deg,#fff7f8,#f8e9ed);border-color:#c94d5c}
+.nav-cta:hover,.btn:hover,.signup-submit:hover{background:linear-gradient(120deg,#b84252,#d66b76);border-color:#c94d5c}
 </style>
 </head>
 <body>
