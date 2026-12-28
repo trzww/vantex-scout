@@ -762,15 +762,11 @@ html[data-theme] body,html[data-theme] header,html[data-theme] .section,html[dat
 </style>
 <script id="vantex-auto-theme-script">
 (() => {
- const zone='Asia/Qatar';
- function applyTheme(){
-  const parts=new Intl.DateTimeFormat('en-GB',{timeZone:zone,hour:'2-digit',hourCycle:'h23'}).formatToParts(new Date());
-  const hour=Number(parts.find(p=>p.type==='hour')?.value ?? 12);
-  document.documentElement.dataset.theme=(hour>=6&&hour<18)?'light':'dark';
- }
+ const preference=window.matchMedia('(prefers-color-scheme: dark)');
+ function applyTheme(){document.documentElement.dataset.theme=preference.matches?'dark':'light';}
  applyTheme();
- setInterval(applyTheme,5*60*1000);
- document.addEventListener('visibilitychange',()=>{if(!document.hidden)applyTheme();});
+ if(preference.addEventListener)preference.addEventListener('change',applyTheme);
+ else preference.addListener(applyTheme);
 })();
 </script>
 
