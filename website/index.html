@@ -170,12 +170,36 @@ header,.section,.closing,.foot{background:linear-gradient(115deg,#08090b 0%,#100
 .signup-role[aria-pressed=true]{background:linear-gradient(135deg,#fff7f8,#f8e9ed);border-color:#c94d5c}
 .nav-cta:hover,.btn:hover,.signup-submit:hover{background:linear-gradient(120deg,#b84252,#d66b76);border-color:#c94d5c}
 .ticker-in a{color:inherit;text-decoration:none;transition:color .18s ease}.ticker-in a:hover,.ticker-in a:focus-visible{color:#e17b83}.ticker-in a:focus-visible{outline:1px solid #e17b83;outline-offset:4px;border-radius:2px}.ticker-in .ticker-brand{color:#f4f4f5}
+
+/* VANTEX pricing — isolated styles for the plans section only. */
+.pricing-section{padding-top:82px;padding-bottom:86px}
+.pricing-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:stretch}
+.plan-card{display:flex;flex-direction:column;min-width:0;padding:23px 20px 20px;background:#fff;color:#17181b;border:1px solid #e7e5e7;border-radius:12px;box-shadow:0 14px 38px #0003}
+.plan-featured{border:1.5px solid #c94d5c;box-shadow:0 18px 44px #9e34401c}
+.plan-card-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.plan-name{font-size:17px;font-weight:750;letter-spacing:-.35px}
+.plan-tag{padding:5px 7px;border-radius:4px;background:#f8edef;color:#a83d4a;font-size:8px;font-weight:800;letter-spacing:.7px;white-space:nowrap}
+.plan-price{margin:23px 0 10px;font-size:30px;line-height:1.1;font-weight:750;letter-spacing:-1px;color:#17181b}
+.plan-price span{font-size:11px;font-weight:500;letter-spacing:0;color:#777d86}
+.plan-price.plan-custom{font-size:27px}
+.plan-description{min-height:56px;margin:0 0 16px;color:#656b74;font-size:11px;line-height:1.55}
+.plan-card ul{display:grid;gap:11px;margin:0 0 22px;padding:0;list-style:none;color:#424750;font-size:11px;line-height:1.45}
+.plan-card li{position:relative;padding-left:18px}
+.plan-card li:before{content:"✓";position:absolute;left:0;top:0;color:#bd4654;font-weight:800}
+.plan-button{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:42px;margin-top:auto;padding:10px 12px;border:1px solid #1b1c20;border-radius:6px;background:#1b1c20;color:#fff;font-size:11px;font-weight:700;cursor:pointer;transition:background .18s,border-color .18s,transform .18s}
+.plan-button:hover{background:#bd4654;border-color:#bd4654;transform:translateY(-1px)}
+.plan-featured .plan-button{background:#bd4654;border-color:#bd4654}
+.plan-featured .plan-button:hover{background:#9f3543;border-color:#9f3543}
+.pricing-note{max-width:850px;margin:19px auto 0;color:#a5a8ae;font-size:10px;line-height:1.6;text-align:center}
+.signup-plan-note{margin:10px 0;padding:10px 12px;border:1px solid #f0d4d8;border-radius:6px;background:#fff5f6;color:#8d3440;font-size:11px;line-height:1.5}
+@media(max-width:1000px){.pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.pricing-section{padding-top:58px;padding-bottom:62px}.pricing-grid{grid-template-columns:1fr;gap:12px}.plan-card{padding:21px}.plan-description{min-height:0}.plan-price{margin-top:18px}}
 </style>
 </head>
 <body>
 <header class="wrap">
 <a class="brand" href="#" aria-label="VANTEX home"><span class="mark" aria-hidden="true"></span><span class="wordmark">VANTEX</span></a>
-<nav class="nav"><a href="#marketplace">The marketplace</a><a href="#brands">For brands</a><a href="#creators">For creators</a></nav>
+<nav class="nav"><a href="#marketplace">The marketplace</a><a href="#brands">For brands</a><a href="#creators">For creators</a><a href="#pricing">Plans</a></nav>
 <button class="nav-cta" type="button" data-open-signup>Join VANTEX <span>↗</span></button>
 </header>
 <main>
@@ -237,6 +261,40 @@ header,.section,.closing,.foot{background:linear-gradient(115deg,#08090b 0%,#100
 <div class="section-head"><div class="kicker">How it starts</div><h2>From first match to finished campaign.</h2><p>We’re starting hands-on in Qatar, learning from real campaigns, and building the platform around what both sides actually need.</p></div>
 <div class="flow"><article><div class="n">01 / DISCOVER</div><h3>Show us what you need.</h3><p>Brands share their goals. Creators and promoters share what makes their audience unique.</p></article><article><div class="n">02 / MATCH</div><h3>Find the right partnership.</h3><p>We bring the right people together and make sure expectations are clear before work begins.</p></article><article><div class="n">03 / DELIVER</div><h3>Make the collaboration count.</h3><p>Keep deliverables, deadlines, and progress organised through the campaign.</p></article></div>
 </section>
+<section class="wrap pricing-section" id="pricing">
+ <div class="section-head"><div class="kicker">VANTEX plans</div><h2>Start small. Build bigger partnerships.</h2><p>Simple monthly plans for brands in Qatar. Creators and promoters can join the network for free.</p></div>
+ <div class="pricing-grid">
+  <article class="plan-card">
+   <div class="plan-card-top"><span class="plan-name">Discover</span><span class="plan-tag">FREE</span></div>
+   <div class="plan-price">QAR 0 <span>/ month</span></div>
+   <p class="plan-description">For brands exploring the network and making their first connections.</p>
+   <ul><li>Create a brand profile</li><li>Browse creator profiles</li><li>Save up to 5 creators</li><li>1 partnership request per month</li></ul>
+   <button class="plan-button" type="button" data-open-signup data-role="brand" data-plan="Discover">Start free <span>↗</span></button>
+  </article>
+  <article class="plan-card">
+   <div class="plan-card-top"><span class="plan-name">Partner</span><span class="plan-tag">GET STARTED</span></div>
+   <div class="plan-price">QAR 99 <span>/ month</span></div>
+   <p class="plan-description">For growing brands ready to build a consistent creator network.</p>
+   <ul><li>Everything in Discover</li><li>Save up to 25 creators</li><li>Up to 3 partnership requests per month</li><li>Campaign status tracking</li><li>Standard support</li></ul>
+   <button class="plan-button" type="button" data-open-signup data-role="brand" data-plan="Partner">Choose Partner <span>↗</span></button>
+  </article>
+  <article class="plan-card plan-featured">
+   <div class="plan-card-top"><span class="plan-name">Accelerate</span><span class="plan-tag">MOST POPULAR</span></div>
+   <div class="plan-price">QAR 249 <span>/ month</span></div>
+   <p class="plan-description">For brands running multiple campaigns and seeking more support.</p>
+   <ul><li>Everything in Partner</li><li>Unlimited saved creators</li><li>Up to 10 partnership requests per month</li><li>Priority match review</li><li>Multiple active campaigns</li><li>Campaign performance summaries</li></ul>
+   <button class="plan-button" type="button" data-open-signup data-role="brand" data-plan="Accelerate">Choose Accelerate <span>↗</span></button>
+  </article>
+  <article class="plan-card">
+   <div class="plan-card-top"><span class="plan-name">Enterprise</span><span class="plan-tag">CUSTOM</span></div>
+   <div class="plan-price plan-custom">Let's talk</div>
+   <p class="plan-description">For teams with larger partnership programmes and tailored needs.</p>
+   <ul><li>Custom request and campaign volumes</li><li>Multiple team members</li><li>Dedicated partnership management</li><li>Tailored onboarding and reporting</li><li>Custom commercial terms</li></ul>
+   <button class="plan-button" type="button" data-open-signup data-role="brand" data-plan="Enterprise">Discuss Enterprise <span>↗</span></button>
+  </article>
+ </div>
+ <p class="pricing-note">Any VANTEX-managed campaign or success fee will be agreed with the brand before a partnership is confirmed. Selecting a paid plan requests access; it does not charge you online.</p>
+</section>
 <section class="wrap closing" id="pilot"><div class="kicker" style="justify-content:center">VANTEX · QATAR PILOT</div><h2>Your next partnership starts with a connection.</h2><p>We’re preparing the first VANTEX partnerships. Whether you represent a brand or create content, there’s a place for you in the network.</p><button class="btn" type="button" data-open-signup>Join the network <span>↗</span></button></section>
 </main>
 
@@ -256,11 +314,13 @@ header,.section,.closing,.foot{background:linear-gradient(115deg,#08090b 0%,#100
   <div class="signup-content">
    <div class="signup-topline"><button class="signup-back" type="button" id="signup-close">← Back to VANTEX</button><span>SECURE ACCOUNT ACCESS</span></div>
    <div class="signup-heading"><div class="kicker">JOIN THE NETWORK</div><h1 id="signup-title">Create your account</h1><p id="signup-subtitle">Choose how you'll use VANTEX. You can complete your profile later.</p></div>
+   <p class="signup-plan-note" id="signup-plan-note" hidden></p>
    <div class="signup-roles" id="signup-roles">
     <button type="button" class="signup-role" data-account-type="brand" aria-pressed="true"><span class="role-icon">▧</span><span><strong>I'm a brand</strong><small>Find creators and grow your business.</small></span><i class="role-check"></i></button>
     <button type="button" class="signup-role" data-account-type="promoter" aria-pressed="false"><span class="role-icon">✳</span><span><strong>I'm a creator / promoter</strong><small>Showcase your work and find campaigns.</small></span><i class="role-check"></i></button>
    </div>
    <form id="signup-form">
+    <input type="hidden" name="selected_plan" value="">
     <div class="signup-fields">
      <label id="name-field">Full name<input name="full_name" autocomplete="name" placeholder="Your full name" required maxlength="90"></label>
      <label id="org-field">Business name<input name="organization_name" autocomplete="organization" placeholder="Your company or brand" maxlength="120"></label>
@@ -384,6 +444,17 @@ header,.section,.closing,.foot{background:linear-gradient(115deg,#08090b 0%,#100
 </script>
 
 
+<script>
+(() => {
+ const input=document.querySelector('[name="selected_plan"]');
+ const note=document.getElementById('signup-plan-note');
+ document.querySelectorAll('[data-plan]').forEach(button=>button.addEventListener('click',()=>{
+  const plan=button.dataset.plan||'';
+  if(input)input.value=plan;
+  if(note){note.hidden=false;note.textContent=plan==='Enterprise'?'You selected Enterprise. We’ll discuss a custom arrangement before any commitment':`You selected ${plan}. This is a request for access, not a charge. We’ll confirm details before any paid subscription begins.`;}
+ }));
+})();
+</script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 (() => {
@@ -435,7 +506,7 @@ header,.section,.closing,.foot{background:linear-gradient(115deg,#08090b 0%,#100
   const fd=new FormData(form),email=String(fd.get('email')||'').trim(),password=String(fd.get('password')||'');
   try{
    if(mode==='signup'){
-    const {data,error}=await client.auth.signUp({email,password,options:{emailRedirectTo:location.origin+'/',data:{account_type:accountType,full_name:String(fd.get('full_name')||'').trim(),organization_name:String(fd.get('organization_name')||'').trim(),instagram_handle:String(fd.get('instagram_handle')||'').trim().replace(/^@/,''),category:String(fd.get('category')||'')}}});
+    const {data,error}=await client.auth.signUp({email,password,options:{emailRedirectTo:location.origin+'/',data:{account_type:accountType,full_name:String(fd.get('full_name')||'').trim(),organization_name:String(fd.get('organization_name')||'').trim(),instagram_handle:String(fd.get('instagram_handle')||'').trim().replace(/^@/,''),category:String(fd.get('category')||''),selected_plan:String(fd.get('selected_plan')||'')}}});
     if(error)throw error;
     if(data.session){status.textContent='Your account is ready. You are signed in.';setTimeout(close,1400);}
     else{status.textContent='Check your inbox for a confirmation email. Once confirmed, sign in here.';form.reset();}
@@ -486,7 +557,7 @@ header,.section,.closing,.foot{background:linear-gradient(115deg,#08090b 0%,#100
   const fd=new FormData(form),email=String(fd.get('email')||'').trim(),password=String(fd.get('password')||'');
   try{
    if(mode==='signup'){
-    const {data,error}=await client.auth.signUp({email,password,options:{emailRedirectTo:location.origin+'/',data:{account_type:accountType,full_name:String(fd.get('full_name')||'').trim(),organization_name:String(fd.get('organization_name')||'').trim(),instagram_handle:String(fd.get('instagram_handle')||'').trim().replace(/^@/,''),category:String(fd.get('category')||'')}}});
+    const {data,error}=await client.auth.signUp({email,password,options:{emailRedirectTo:location.origin+'/',data:{account_type:accountType,full_name:String(fd.get('full_name')||'').trim(),organization_name:String(fd.get('organization_name')||'').trim(),instagram_handle:String(fd.get('instagram_handle')||'').trim().replace(/^@/,''),category:String(fd.get('category')||''),selected_plan:String(fd.get('selected_plan')||'')}}});
     if(error)throw error;
     if(data.session){status.textContent='Your account is ready. You are signed in.';setTimeout(close,1200);}
     else{status.textContent='Check your inbox for the confirmation email. Once you confirm, come back here and sign in.';form.reset();}
