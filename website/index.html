@@ -67,7 +67,7 @@ header{height:82px;display:flex;align-items:center;justify-content:space-between
 .signup-fields{display:grid;grid-template-columns:1fr 1fr;gap:15px 13px}
 .signup-fields label{display:grid;gap:7px;color:#c3babb;font-size:10px;font-weight:650;letter-spacing:.2px}
 .signup-fields label:nth-child(1),.signup-fields label:nth-child(2){grid-column:span 1}
-.signup-fields input,.signup-fields select{width:100%;height:45px;padding:0 13px;border:1px solid #373236;background:#111012;color:#f4efec;border-radius:4px;font:12px inherit;outline:none;transition:border-color .2s,background .2s}
+.signup-fields input,.signup-fields select{width:100%;height:45px;padding:0 13px;border:1px solid #373236;background:#111012;color:#f4efec;border-radius:4px;font:inherit;font-size:12px;outline:none;transition:border-color .2s,background .2s}
 .signup-fields input::placeholder{color:#686164}
 .signup-fields input:focus,.signup-fields select:focus{border-color:#bd5964;background:#171316}
 .signup-submit{width:100%;height:48px;margin-top:21px;border:1px solid #d05b67;background:linear-gradient(110deg,#9d293a,#c44453);color:white;border-radius:4px;font-size:12px;font-weight:800;letter-spacing:.3px;cursor:pointer;transition:filter .2s,transform .2s}
@@ -304,7 +304,7 @@ header{height:82px;display:flex;align-items:center;justify-content:space-between
   roles.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.accountType===role)));
   org.hidden=role!=='brand';social.hidden=role!=='promoter';
   org.querySelector('input').required=role==='brand';
-  category.querySelector('select').setAttribute('aria-label',role==='brand'?'Industry':'Creator category');
+  category.querySelector('select').setAttribute('aria-label',role==='brand'?'Industry':'Creator niche');category.querySelector('select').options[0].textContent=role==='brand'?'Select an industry (optional)':'Select a creator niche (optional)';
  }
  function open(role){
   mode='signup';setRole(role||'brand');updateMode();overlay.hidden=false;document.body.style.overflow='hidden';
@@ -349,7 +349,6 @@ header{height:82px;display:flex;align-items:center;justify-content:space-between
   }catch(err){status.textContent=err.message||'Something went wrong. Please try again.';}
   finally{submit.disabled=false;submit.innerHTML=mode==='signup'?'Create account <span aria-hidden="true">↗</span>':'Sign in <span aria-hidden="true">↗</span>';}
  });
- document.getElementById('signup-close').addEventListener('click',close);
  setRole('brand');updateMode();
  if(location.hash==='#join')open('brand');
 })();
