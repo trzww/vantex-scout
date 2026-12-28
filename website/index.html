@@ -310,7 +310,7 @@ a:focus-visible,button:focus-visible{outline-color:#B8975A!important}
 <header class="wrap">
 <a class="brand" href="#" aria-label="VANTEX home"><span class="mark" aria-hidden="true"></span><span class="wordmark">VANTEX</span></a>
 <nav class="nav"><a href="#marketplace">The marketplace</a><a href="#brands">For brands</a><a href="#creators">For creators</a><a href="#pricing">Plans</a></nav>
-<button class="nav-cta" type="button" data-open-signup>Join VANTEX <span>↗</span></button>
+<div class="header-actions"><div class="theme-switch" role="group" aria-label="Choose appearance"><button type="button" data-theme-choice="light" aria-pressed="false">☀ Light</button><button type="button" data-theme-choice="dark" aria-pressed="false">☾ Night</button></div><button class="nav-cta" type="button" data-open-signup>Join VANTEX <span>↗</span></button></div>
 </header>
 <main>
 <section class="wrap hero">
@@ -759,14 +759,36 @@ html[data-theme="dark"] .signup-plan-note{background:#382229;color:var(--vt-text
 html[data-theme="light"] .product,html[data-theme="dark"] .product{transform-style:preserve-3d}
 html[data-theme] .nav-cta,html[data-theme] .btn,html[data-theme] .plan-button,html[data-theme] .signup-submit{transition:background .2s,border-color .2s,color .2s}
 html[data-theme] body,html[data-theme] header,html[data-theme] .section,html[data-theme] .creator-directory,html[data-theme] .statement,html[data-theme] .ticker,html[data-theme] .plan-card,html[data-theme] .audience,html[data-theme] .creator-card{transition:background-color .25s,color .25s,border-color .25s}
+
+/* Manual appearance controls */
+.header-actions{display:flex;align-items:center;gap:12px}
+.theme-switch{display:inline-flex;align-items:center;gap:3px;padding:3px;border:1px solid var(--vt-line);border-radius:7px;background:var(--vt-card)}
+.theme-switch button{padding:7px 9px;border:0;border-radius:5px;background:transparent;color:var(--vt-muted);font-size:11px;font-weight:600;cursor:pointer}
+.theme-switch button[aria-pressed="true"]{background:var(--vt-accent);color:#fff}
+html[data-theme="dark"] .theme-switch button[aria-pressed="true"]{color:#140C0E}
+@media(max-width:600px){.header-actions{gap:7px}.theme-switch{gap:1px}.theme-switch button{padding:7px 6px;font-size:10px}.nav-cta{padding:9px 10px}}
 </style>
 <script id="vantex-auto-theme-script">
 (() => {
+ const root=document.documentElement;
  const preference=window.matchMedia('(prefers-color-scheme: dark)');
- function applyTheme(){document.documentElement.dataset.theme=preference.matches?'dark':'light';}
- applyTheme();
- if(preference.addEventListener)preference.addEventListener('change',applyTheme);
- else preference.addListener(applyTheme);
+ const buttons=[...document.querySelectorAll('[data-theme-choice]')];
+ let manualChoice=null;
+ try{manualChoice=localStorage.getItem('vantex-theme-choice');}catch(e){}
+ function applyTheme(theme){
+  const selected=theme|| (preference.matches?'dark':'light');
+  root.dataset.theme=selected;
+  buttons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.themeChoice===selected)));
+ }
+ applyTheme(manualChoice);
+ buttons.forEach(button=>button.addEventListener('click',()=>{
+  manualChoice=button.dataset.themeChoice;
+  try{localStorage.setItem('vantex-theme-choice',manualChoice);}catch(e){}
+  applyTheme(manualChoice);
+ }));
+ function followSystem(){if(!manualChoice)applyTheme();}
+ if(preference.addEventListener)preference.addEventListener('change',followSystem);
+ else preference.addListener(followSystem);
 })();
 </script>
 
