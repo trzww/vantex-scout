@@ -334,6 +334,7 @@ h1 span{color:#ef7d87}
    document.getElementById('directory-back').addEventListener('click',()=>{directory.hidden=true;history.replaceState(null,'',location.pathname+location.search);card.scrollIntoView({behavior:'smooth',block:'center'});});
   }
  }
+ choose('creators');
  tabs.forEach((tab,index)=>{
   tab.addEventListener('click',()=>choose(tab.dataset.tab));
   tab.addEventListener('keydown',event=>{
