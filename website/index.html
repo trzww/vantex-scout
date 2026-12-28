@@ -11,7 +11,13 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 52px));margin:auto}
 header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff13}.brand{display:flex;align-items:center;gap:12px}.mark{width:34px;height:34px;position:relative;display:block}.mark:before,.mark:after{content:"";position:absolute;inset:4px;border:2px solid var(--red2);transform:rotate(45deg)}.mark:after{inset:11px;border-color:#f0d6d4;transform:rotate(0)}.wordmark{font-size:17px;letter-spacing:4px;font-weight:850}.nav{display:flex;gap:32px;color:#b9b5b4;font-size:12px}.nav a:hover{color:white}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;border:1px solid #c34654;background:var(--red);padding:12px 18px;border-radius:4px;font-size:12px;font-weight:750;transition:.2s}.nav-cta:hover,.btn:hover{background:#d44958;transform:translateY(-2px)}.btn.secondary{background:transparent;border-color:#4b4849}.btn.secondary:hover{border-color:#c34654}
 .hero{padding:92px 0 86px;display:grid;grid-template-columns:1fr 1.05fr;gap:60px;align-items:center;min-height:680px;position:relative}.hero:before{content:"";position:absolute;width:500px;height:500px;right:4%;top:10%;background:radial-gradient(circle,#4c1520 0,transparent 68%);filter:blur(35px);opacity:.65;pointer-events:none}.kicker{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#e27a83;font-weight:800;display:flex;align-items:center;gap:10px}.kicker:before{content:"";height:1px;width:25px;background:var(--red2)}h1{font-size:clamp(56px,7vw,88px);line-height:.94;letter-spacing:-6px;margin:23px 0 26px;max-width:620px}h1 span{color:var(--red2)}.hero-copy{max-width:500px;color:#b1acab;font-size:15px;line-height:1.85}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.micro{font-size:10px;color:#777273;margin-top:22px;letter-spacing:.7px}
-.product{position:relative;z-index:1;background:linear-gradient(145deg,#1b1a1d,#101012 72%);border:1px solid #3a3032;border-radius:9px;padding:19px;box-shadow:0 35px 100px #0009,0 0 80px #6c1c2930;transform:perspective(1200px) rotateY(-5deg) rotateX(2deg)}.product-top{display:flex;justify-content:space-between;align-items:center;padding:2px 2px 16px;border-bottom:1px solid #ffffff14}.product-label{font-size:9px;letter-spacing:2px;color:#aaa2a2}.live{font-size:9px;color:#e5a0a5;letter-spacing:1px}.live:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#d84b5b;margin-right:7px;box-shadow:0 0 12px #d84b5b}.product-heading{display:flex;justify-content:space-between;align-items:end;margin:22px 0 16px}.product-heading small{color:#8e888a;font-size:10px}.product-heading strong{display:block;font-size:23px;letter-spacing:-.7px}.pill{font-size:9px;padding:6px 9px;border:1px solid #493137;color:#e5a0a5;border-radius:3px}.match-list{display:grid;gap:9px}.match{display:grid;grid-template-columns:42px 1fr auto;align-items:center;gap:12px;padding:12px;background:#ffffff06;border:1px solid #ffffff0d;border-radius:5px}.avatar{height:40px;width:40px;border-radius:4px;display:grid;place-items:center;background:linear-gradient(145deg,#57222c,#20161b);color:#f1c8c9;font-size:14px;font-weight:800}.match:nth-child(2) .avatar{background:linear-gradient(145deg,#3c3831,#1d1b19);color:#e6d5b8}.match:nth-child(3) .avatar{background:linear-gradient(145deg,#293c3a,#171d1c);color:#c6ddd6}.match b{display:block;font-size:11px}.match small{display:block;color:#8e898a;font-size:9px;margin-top:3px}.score{text-align:right;color:#e4a0a5;font-size:11px;font-weight:750}.score small{display:block;color:#777;font-size:8px;font-weight:500}.product-bottom{display:flex;justify-content:space-between;margin-top:15px;padding-top:13px;border-top:1px solid #ffffff12;color:#888183;font-size:9px}.product-bottom strong{color:#ddd4d0;font-weight:600}
+.product{position:relative;z-index:1;background:radial-gradient(circle at var(--mx,50%) var(--my,40%),#382027 0,transparent 42%),linear-gradient(145deg,#1b1a1d,#101012 72%);border:1px solid #49383b;border-radius:9px;padding:19px;box-shadow:0 35px 100px #0009,0 0 80px #6c1c2930;transform:perspective(1200px) rotateY(var(--ry,-5deg)) rotateX(var(--rx,2deg)) translateY(var(--lift,0px));transition:transform .18s ease-out,border-color .25s,box-shadow .25s;will-change:transform}
+.product-tabs{display:flex;gap:6px;margin:18px 0 15px;padding:4px;background:#09090b;border:1px solid #ffffff12;border-radius:5px}
+.product-tab{flex:1;border:0;background:transparent;color:#888184;padding:9px 7px;border-radius:3px;font:700 9px/1.2 inherit;letter-spacing:.5px;cursor:pointer;transition:.2s}
+.product-tab:hover{color:#fff;background:#ffffff0a}.product-tab[aria-selected=true]{background:#54232d;color:#ffe7e6;box-shadow:inset 0 0 0 1px #a94a56}
+.match-list{min-height:190px}.match-list .match{animation:tabIn .28s ease both}.match-list .match:nth-child(2){animation-delay:.04s}.match-list .match:nth-child(3){animation-delay:.08s}
+@keyframes tabIn{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.product,.match-list .match{transition:none;animation:none}}.product-top{display:flex;justify-content:space-between;align-items:center;padding:2px 2px 16px;border-bottom:1px solid #ffffff14}.product-label{font-size:9px;letter-spacing:2px;color:#aaa2a2}.live{font-size:9px;color:#e5a0a5;letter-spacing:1px}.live:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#d84b5b;margin-right:7px;box-shadow:0 0 12px #d84b5b}.product-heading{display:flex;justify-content:space-between;align-items:end;margin:22px 0 16px}.product-heading small{color:#8e888a;font-size:10px}.product-heading strong{display:block;font-size:23px;letter-spacing:-.7px}.pill{font-size:9px;padding:6px 9px;border:1px solid #493137;color:#e5a0a5;border-radius:3px}.match-list{display:grid;gap:9px}.match{display:grid;grid-template-columns:42px 1fr auto;align-items:center;gap:12px;padding:12px;background:#ffffff06;border:1px solid #ffffff0d;border-radius:5px}.avatar{height:40px;width:40px;border-radius:4px;display:grid;place-items:center;background:linear-gradient(145deg,#57222c,#20161b);color:#f1c8c9;font-size:14px;font-weight:800}.match:nth-child(2) .avatar{background:linear-gradient(145deg,#3c3831,#1d1b19);color:#e6d5b8}.match:nth-child(3) .avatar{background:linear-gradient(145deg,#293c3a,#171d1c);color:#c6ddd6}.match b{display:block;font-size:11px}.match small{display:block;color:#8e898a;font-size:9px;margin-top:3px}.score{text-align:right;color:#e4a0a5;font-size:11px;font-weight:750}.score small{display:block;color:#777;font-size:8px;font-weight:500}.product-bottom{display:flex;justify-content:space-between;margin-top:15px;padding-top:13px;border-top:1px solid #ffffff12;color:#888183;font-size:9px}.product-bottom strong{color:#ddd4d0;font-weight:600}
 .ticker{border-top:1px solid #ffffff14;border-bottom:1px solid #ffffff14;padding:18px 0}.ticker-in{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#777274;font-size:9px;letter-spacing:2px;text-transform:uppercase}.ticker strong{color:#d9cfca}
 .section{padding:105px 0}.section-head{max-width:660px;margin-bottom:40px}.section h2{font-size:clamp(37px,5vw,58px);line-height:1.02;letter-spacing:-3px;margin:18px 0}.section-head p{color:var(--muted);max-width:570px}.audiences{display:grid;grid-template-columns:1fr 1fr;gap:14px}.audience{position:relative;overflow:hidden;padding:31px;border:1px solid var(--line);background:linear-gradient(145deg,#171719,#101012);min-height:310px}.audience:after{content:"";position:absolute;right:-75px;bottom:-120px;width:250px;height:250px;border:1px solid #b13d4a35;transform:rotate(45deg)}.audience .num{color:#d66c78;font-size:10px;letter-spacing:2px}.audience h3{font-size:27px;line-height:1.1;letter-spacing:-1px;margin:25px 0 12px;max-width:380px}.audience p{color:#a7a1a1;max-width:430px;font-size:13px}.audience ul{list-style:none;padding:0;margin:25px 0 0;display:grid;gap:9px;color:#d2cdca;font-size:12px}.audience li:before{content:"↗";color:#dc7780;margin-right:10px}
 .flow{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #5a3439;border-bottom:1px solid #5a3439}.flow article{padding:27px 25px 30px;border-right:1px solid #ffffff12}.flow article:last-child{border:0}.flow .n{font-size:10px;color:#e17a84;letter-spacing:2px}.flow h3{font-size:18px;margin:26px 0 8px}.flow p{font-size:12px;color:#9e9999;max-width:280px;margin:0}
@@ -38,13 +44,18 @@ header{height:82px;display:flex;align-items:center;justify-content:space-between
 </div>
 <div class="product" aria-label="Concept preview of the VANTEX creator matching interface">
 <div class="product-top"><span class="product-label">VANTEX / MATCH NETWORK</span><span class="live">CONCEPT PREVIEW</span></div>
-<div class="product-heading"><div><small>Discover your next partnership</small><strong>Creator matches</strong></div><span class="pill">QATAR PILOT</span></div>
-<div class="match-list">
-<div class="match"><div class="avatar">F</div><div><b>Food & lifestyle</b><small>Short-form video · Local audience</small></div><div class="score">Strong fit<small>BRAND MATCH</small></div></div>
-<div class="match"><div class="avatar">S</div><div><b>Style & culture</b><small>Social storytelling · Community</small></div><div class="score">Strong fit<small>BRAND MATCH</small></div></div>
-<div class="match"><div class="avatar">L</div><div><b>Local experiences</b><small>Reviews · Reels · Promotions</small></div><div class="score">Good fit<small>BRAND MATCH</small></div></div>
+<div class="product-heading"><div><small id="preview-subtitle">Explore relevant talent</small><strong id="preview-title">Creator discovery</strong></div><span class="pill">QATAR PILOT</span></div>
+<div class="product-tabs" role="tablist" aria-label="Marketplace preview">
+<button class="product-tab" type="button" role="tab" id="tab-creators" aria-selected="true" aria-controls="preview-content" data-tab="creators">Creators</button>
+<button class="product-tab" type="button" role="tab" id="tab-campaigns" aria-selected="false" aria-controls="preview-content" data-tab="campaigns" tabindex="-1">Campaigns</button>
+<button class="product-tab" type="button" role="tab" id="tab-matches" aria-selected="false" aria-controls="preview-content" data-tab="matches" tabindex="-1">Matches</button>
 </div>
-<div class="product-bottom"><span>DISCOVER → CONNECT → COLLABORATE</span><strong>One network. Both sides.</strong></div>
+<div class="match-list" id="preview-content" role="tabpanel" aria-labelledby="tab-creators" aria-live="polite">
+<div class="match"><div class="avatar">F</div><div><b>Food & lifestyle</b><small>Short-form video · Local audience</small></div><div class="score">Creator<small>PROFILE</small></div></div>
+<div class="match"><div class="avatar">S</div><div><b>Style & culture</b><small>Social storytelling · Community</small></div><div class="score">Creator<small>PROFILE</small></div></div>
+<div class="match"><div class="avatar">L</div><div><b>Local experiences</b><small>Reviews · Reels · Promotions</small></div><div class="score">Creator<small>PROFILE</small></div></div>
+</div>
+<div class="product-bottom"><span id="preview-foot-left">DISCOVER → FILTER → CONNECT</span><strong id="preview-foot-right">A better way to find talent.</strong></div>
 </div>
 </section>
 <div class="ticker"><div class="wrap ticker-in"><strong>VANTEX / BUILT FOR PARTNERSHIPS</strong><span>Brands</span><span>Creators</span><span>Promoters</span><span>Campaigns</span><span>Qatar · First market</span></div></div>
@@ -63,4 +74,40 @@ header{height:82px;display:flex;align-items:center;justify-content:space-between
 <section class="wrap closing" id="pilot"><div class="kicker" style="justify-content:center">VANTEX · QATAR PILOT</div><h2>Your next partnership starts with a connection.</h2><p>We’re preparing the first VANTEX partnerships. Whether you represent a brand or create content, there’s a place for you in the network.</p><a class="btn" href="#marketplace">Explore the network <span>↗</span></a></section>
 </main>
 <footer class="foot"><div class="wrap foot-in"><div><strong>VANTEX</strong><div>Make attention count.</div></div><div>© 2026 VANTEX. All rights reserved.</div></div></footer>
+<script>
+(() => {
+ const card=document.querySelector('.product'); if(!card)return;
+ const tabs=[...card.querySelectorAll('[role="tab"]')],panel=card.querySelector('[role="tabpanel"]');
+ const title=document.getElementById('preview-title'),subtitle=document.getElementById('preview-subtitle');
+ const footLeft=document.getElementById('preview-foot-left'),footRight=document.getElementById('preview-foot-right');
+ const views={
+ creators:{title:'Creator discovery',subtitle:'Explore relevant talent',foot:['DISCOVER → FILTER → CONNECT','A better way to find talent.'],rows:[['F','Food & lifestyle','Short-form video · Local audience','Creator','PROFILE'],['S','Style & culture','Social storytelling · Community','Creator','PROFILE'],['L','Local experiences','Reviews · Reels · Promotions','Creator','PROFILE']]},
+ campaigns:{title:'Open campaigns',subtitle:'Opportunities taking shape',foot:['BRIEF → PROPOSAL → DELIVERY','Clear work. Clear expectations.'],rows:[['01','New menu launch','Food content · 2 short videos','Open','BRIEF'],['02','Summer collection','Style · Social promotion','Open','BRIEF'],['03','Weekend experience','Local reviews · Reels','Open','BRIEF']]},
+ matches:{title:'Recommended matches',subtitle:'See where both sides align',foot:['ALIGN → AGREE → GROW','The right fit, made clearer.'],rows:[['F','Food & lifestyle','Audience and niche alignment','92%','FIT'],['S','Style & culture','Content style alignment','87%','FIT'],['L','Local experiences','Location and reach alignment','81%','FIT']]}
+ };
+ function choose(name){
+  const view=views[name]||views.creators;
+  tabs.forEach(tab=>{const active=tab.dataset.tab===name;tab.setAttribute('aria-selected',String(active));tab.tabIndex=active?0:-1;});
+  const active=tabs.find(tab=>tab.dataset.tab===name);panel.setAttribute('aria-labelledby',active.id);
+  title.textContent=view.title;subtitle.textContent=view.subtitle;footLeft.textContent=view.foot[0];footRight.textContent=view.foot[1];
+  panel.innerHTML=view.rows.map(row=>'<div class="match"><div class="avatar">'+row[0]+'</div><div><b>'+row[1]+'</b><small>'+row[2]+'</small></div><div class="score">'+row[3]+'<small>'+row[4]+'</small></div></div>').join('');
+ }
+ tabs.forEach((tab,index)=>{
+  tab.addEventListener('click',()=>choose(tab.dataset.tab));
+  tab.addEventListener('keydown',event=>{
+   if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;event.preventDefault();
+   let next=index;if(event.key==='ArrowRight')next=(index+1)%tabs.length;if(event.key==='ArrowLeft')next=(index-1+tabs.length)%tabs.length;if(event.key==='Home')next=0;if(event.key==='End')next=tabs.length-1;
+   tabs[next].focus();choose(tabs[next].dataset.tab);
+  });
+ });
+ if(window.matchMedia('(hover: hover) and (pointer: fine)').matches&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  card.addEventListener('pointermove',event=>{
+   const r=card.getBoundingClientRect(),x=(event.clientX-r.left)/r.width,y=(event.clientY-r.top)/r.height;
+   card.style.setProperty('--ry',((x-.5)*11)+'deg');card.style.setProperty('--rx',((.5-y)*8)+'deg');
+   card.style.setProperty('--mx',(x*100)+'%');card.style.setProperty('--my',(y*100)+'%');card.style.setProperty('--lift','-3px');
+  });
+  card.addEventListener('pointerleave',()=>{card.style.setProperty('--ry','-5deg');card.style.setProperty('--rx','2deg');card.style.setProperty('--mx','50%');card.style.setProperty('--my','40%');card.style.setProperty('--lift','0px');});
+ }
+})();
+</script>
 </body></html>
