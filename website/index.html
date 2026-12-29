@@ -310,7 +310,7 @@ a:focus-visible,button:focus-visible{outline-color:#B8975A!important}
 <header class="wrap">
 <a class="brand" href="#" aria-label="VANTEX home"><span class="mark" aria-hidden="true"></span><span class="wordmark">VANTEX</span></a>
 <nav class="nav"><a href="#marketplace">The marketplace</a><a href="#brands">For brands</a><a href="#creators">For creators</a><a href="#verified">Verified work</a><a href="#pricing">Plans</a></nav>
-<div class="header-actions"><div class="theme-switch" role="group" aria-label="Choose appearance"><button type="button" data-theme-choice="light" aria-pressed="false">☀ Light</button><button type="button" data-theme-choice="dark" aria-pressed="false">☾ Night</button></div><button class="nav-cta" type="button" data-open-signup>Join VANTEX <span>↗</span></button></div>
+<div class="header-actions"><button class="nav-cta" type="button" data-open-signup>Join VANTEX <span>↗</span></button></div>
 </header>
 <main>
 <section class="wrap hero">
@@ -933,52 +933,6 @@ html[data-theme="dark"] .theme-switch button[aria-pressed="true"]{color:#140C0E!
 html[data-theme="dark"] .theme-switch button[aria-pressed="true"]{color:#140C0E}
 @media(max-width:600px){.header-actions{gap:7px}.theme-switch{gap:1px}.theme-switch button{padding:7px 6px;font-size:10px}.nav-cta{padding:9px 10px}}
 
-/* Final night-mode contrast correction */
-html[data-theme="dark"] body *{color:#F5EDE6!important}
-html[data-theme="dark"] body .kicker,
-html[data-theme="dark"] body h1 span,
-html[data-theme="dark"] body .statement blockquote span,
-html[data-theme="dark"] body .creator-tag,
-html[data-theme="dark"] body .creator-handle,
-html[data-theme="dark"] body .category-detail .detail-tags,
-html[data-theme="dark"] body .audience .num,
-html[data-theme="dark"] body .flow .n,
-html[data-theme="dark"] body .signup-eyebrow,
-html[data-theme="dark"] body .signup-point i,
-html[data-theme="dark"] body .signup-switch button,
-html[data-theme="dark"] body .signup-back{color:#D9667A!important}
-html[data-theme="dark"] body .product-label,
-html[data-theme="dark"] body .product-heading small,
-html[data-theme="dark"] body .match small,
-html[data-theme="dark"] body .score small,
-html[data-theme="dark"] body .product-bottom,
-html[data-theme="dark"] body .section-head p,
-html[data-theme="dark"] body .hero-copy,
-html[data-theme="dark"] body .micro,
-html[data-theme="dark"] body .audience p,
-html[data-theme="dark"] body .audience ul,
-html[data-theme="dark"] body .plan-description,
-html[data-theme="dark"] body .pricing-note,
-html[data-theme="dark"] body .directory-note,
-html[data-theme="dark"] body .signup-role small,
-html[data-theme="dark"] body .signup-fields label,
-html[data-theme="dark"] body .signup-switch,
-html[data-theme="dark"] body .signup-topline span,
-html[data-theme="dark"] body .signup-story-copy>p,
-html[data-theme="dark"] body .signup-point,
-html[data-theme="dark"] body .signup-story-foot{color:#cbbdb7!important}
-html[data-theme="dark"] body .nav-cta,
-html[data-theme="dark"] body .btn,
-html[data-theme="dark"] body .plan-button,
-html[data-theme="dark"] body .signup-submit,
-html[data-theme="dark"] body .creator-actions a,
-html[data-theme="dark"] body .theme-switch button[aria-pressed="true"]{color:#140C0E!important}
-html[data-theme="dark"] body .btn.secondary,
-html[data-theme="dark"] body .creator-actions a.secondary{color:#D9667A!important}
-html[data-theme="dark"] body .product-tab{color:#cbbdb7!important}
-html[data-theme="dark"] body .product-tab[aria-selected="true"]{color:#F5EDE6!important}
-
-
 /* VANTEX blended colour treatment — soft transitions, no hard colour blocks */
 html[data-theme="light"] body{
  background:linear-gradient(180deg,#FAF6F1 0%,#F8F1EA 34%,#F3EAE1 68%,#FAF6F1 100%)!important;
@@ -1114,14 +1068,11 @@ header.wrap .brand{flex:0 0 auto}
 header.wrap .nav{display:flex;align-items:center;justify-content:center;gap:clamp(13px,2vw,25px);white-space:nowrap}
 header.wrap .nav a{font-size:12px;font-weight:550;transition:color .18s ease}
 header.wrap .header-actions{flex:0 0 auto;gap:9px}
-header.wrap .theme-switch{border-radius:999px;padding:3px}
-header.wrap .theme-switch button{border-radius:999px;padding:7px 9px}
 header.wrap .nav-cta{border-radius:999px;padding:11px 16px;white-space:nowrap}
 html[data-theme="light"] header.wrap{background:rgba(250,246,241,.78)!important;border-color:rgba(128,0,32,.14)!important;box-shadow:0 12px 34px rgba(42,18,20,.09),inset 0 1px rgba(255,255,255,.62)}
 html[data-theme="dark"] header.wrap{background:rgba(25,14,18,.76)!important;border-color:rgba(217,102,122,.18)!important;box-shadow:0 14px 38px rgba(0,0,0,.25),inset 0 1px rgba(255,255,255,.045)}
 html[data-theme="dark"] header.wrap .nav{color:#d6c8ca}
 html[data-theme="dark"] header.wrap .nav a:hover{color:#D9667A}
-html[data-theme="dark"] header.wrap .theme-switch{background:rgba(255,255,255,.055);border-color:rgba(217,102,122,.2)}
 @media(max-width:900px){
  header.wrap{gap:12px;padding-left:16px;padding-right:12px}
  header.wrap .nav{gap:12px}
@@ -1131,17 +1082,43 @@ html[data-theme="dark"] header.wrap .theme-switch{background:rgba(255,255,255,.0
  header.wrap{top:8px;width:calc(100% - 28px);margin-top:8px;min-height:62px;padding:8px 10px 8px 15px;gap:8px}
  header.wrap .nav{display:none}
  header.wrap .header-actions{gap:6px}
- header.wrap .theme-switch button{padding:7px 8px;font-size:10px}
  header.wrap .nav-cta{padding:10px 12px;font-size:11px}
 }
 @media(max-width:390px){
  header.wrap{width:calc(100% - 20px);padding-left:12px;padding-right:8px}
  header.wrap .wordmark{font-size:14px;letter-spacing:1.5px}
- header.wrap .theme-switch button{padding:6px;font-size:9px}
  header.wrap .nav-cta{padding:9px 10px;font-size:10px}
 }
 @media(prefers-reduced-motion:reduce){header.wrap{transition:none}}
 
+
+/* Restore the original VANTEX night appearance while retaining system-based switching. */
+html[data-theme="dark"]{--vt-bg:#08090b;--vt-card:#fff;--vt-text:#f7f7f8;--vt-muted:#a5a8ae;--vt-line:#292b30;--vt-accent:#c94d5c;--vt-hover:#ef7d87;--vt-gold:#ef7d87;color-scheme:dark;background:#08090b}
+html[data-theme="dark"] body{background:radial-gradient(ellipse at 78% 8%,#241116 0%,#100c10 38%,#08090b 76%)!important;color:#f7f7f8!important}
+html[data-theme="dark"] header,html[data-theme="dark"] .section,html[data-theme="dark"] .closing,html[data-theme="dark"] .foot{background:transparent!important;color:#f7f7f8!important;border-color:#292b30!important}
+html[data-theme="dark"] header.wrap{background:rgba(12,10,12,.78)!important;border-color:rgba(201,77,92,.2)!important}
+html[data-theme="dark"] .creator-directory,html[data-theme="dark"] .ticker{background:#101115!important;color:#f7f7f8!important;border-color:#292b30!important}
+html[data-theme="dark"] .statement{background:#111216!important;color:#fff!important;border-color:#292b30!important}
+html[data-theme="dark"] .product,html[data-theme="dark"] .creator-card,html[data-theme="dark"] .audience,html[data-theme="dark"] .plan-card{background:#fff!important;background-image:none!important;color:#17181b!important;border-color:#fff!important;box-shadow:0 14px 35px #0005!important}
+html[data-theme="dark"] .match{background:#fff!important;color:#17181b!important;border-color:#e4e6e9!important}
+html[data-theme="dark"] .product-tabs,html[data-theme="dark"] .category-detail,html[data-theme="dark"] .directory-back{background:#f3f3f3!important;color:#202228!important;border-color:#e3e5e8!important}
+html[data-theme="dark"] .product-tab{color:#646a73!important}
+html[data-theme="dark"] .product-tab[aria-selected="true"]{background:#fff!important;color:#17181b!important}
+html[data-theme="dark"] .product-heading strong,html[data-theme="dark"] .match b,html[data-theme="dark"] .creator-card h3,html[data-theme="dark"] .audience h3,html[data-theme="dark"] .plan-name,html[data-theme="dark"] .plan-card li,html[data-theme="dark"] .plan-price{color:#17181b!important}
+html[data-theme="dark"] .product-label,html[data-theme="dark"] .product-heading small,html[data-theme="dark"] .match small,html[data-theme="dark"] .score small,html[data-theme="dark"] .product-bottom,html[data-theme="dark"] .creator-card p,html[data-theme="dark"] .audience p,html[data-theme="dark"] .audience ul,html[data-theme="dark"] .plan-description,html[data-theme="dark"] .pricing-note{color:#646a73!important}
+html[data-theme="dark"] .kicker,html[data-theme="dark"] h1 span,html[data-theme="dark"] .statement blockquote span,html[data-theme="dark"] .creator-tag,html[data-theme="dark"] .creator-handle,html[data-theme="dark"] .audience .num,html[data-theme="dark"] .flow .n,html[data-theme="dark"] .signup-eyebrow{color:#ef7d87!important}
+html[data-theme="dark"] .hero-copy,html[data-theme="dark"] .section-head p,html[data-theme="dark"] .flow p,html[data-theme="dark"] .closing p,html[data-theme="dark"] .directory-head p,html[data-theme="dark"] .directory-note{color:#a5a8ae!important}
+html[data-theme="dark"] .nav-cta,html[data-theme="dark"] .btn,html[data-theme="dark"] .plan-button,html[data-theme="dark"] .signup-submit,html[data-theme="dark"] .creator-actions a{background:#f5f5f6!important;border-color:#f5f5f6!important;color:#111216!important}
+html[data-theme="dark"] .nav-cta:hover,html[data-theme="dark"] .btn:hover,html[data-theme="dark"] .plan-button:hover,html[data-theme="dark"] .signup-submit:hover{background:#c94d5c!important;border-color:#c94d5c!important;color:#fff!important}
+html[data-theme="dark"] .btn.secondary,html[data-theme="dark"] .creator-actions a.secondary{background:transparent!important;color:#f5f5f6!important;border-color:#555960!important}
+html[data-theme="dark"] .signup-overlay{background:#08090b!important;color:#17181b!important}
+html[data-theme="dark"] .signup-story{background:#101115!important;color:#fff!important;border-color:#292b30!important}
+html[data-theme="dark"] .signup-main,html[data-theme="dark"] .signup-content{background:#fff!important;color:#17181b!important;border-color:#e5e6e9!important}
+html[data-theme="dark"] .signup-heading h1,html[data-theme="dark"] .signup-role strong{color:#17181b!important}
+html[data-theme="dark"] .signup-story-copy>p,html[data-theme="dark"] .signup-point{color:#b2b5bc!important}
+html[data-theme="dark"] .signup-role,html[data-theme="dark"] .signup-fields input,html[data-theme="dark"] .signup-fields select{background:#fff!important;color:#17181b!important;border-color:#d9dce1!important}
+html[data-theme="dark"] .signup-switch,html[data-theme="dark"] .signup-role small,html[data-theme="dark"] .signup-fields label{color:#666c75!important}
+html[data-theme="dark"] .signup-switch button,html[data-theme="dark"] .signup-back{color:#c94d5c!important}
 </style>
 
 <style id="vantex-brand-mark-consistency">
@@ -1155,23 +1132,10 @@ html[data-theme="light"] .mark,html[data-theme="dark"] .mark{border-color:#c94d5
 (() => {
  const root=document.documentElement;
  const preference=window.matchMedia('(prefers-color-scheme: dark)');
- const buttons=[...document.querySelectorAll('[data-theme-choice]')];
- let manualChoice=null;
- try{manualChoice=localStorage.getItem('vantex-theme-choice');}catch(e){}
- function applyTheme(theme){
-  const selected=theme|| (preference.matches?'dark':'light');
-  root.dataset.theme=selected;
-  buttons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.themeChoice===selected)));
- }
- applyTheme(manualChoice);
- buttons.forEach(button=>button.addEventListener('click',()=>{
-  manualChoice=button.dataset.themeChoice;
-  try{localStorage.setItem('vantex-theme-choice',manualChoice);}catch(e){}
-  applyTheme(manualChoice);
- }));
- function followSystem(){if(!manualChoice)applyTheme();}
- if(preference.addEventListener)preference.addEventListener('change',followSystem);
- else preference.addListener(followSystem);
+ function applyTheme(){root.dataset.theme=preference.matches?'dark':'light';}
+ applyTheme();
+ if(preference.addEventListener) preference.addEventListener('change',applyTheme);
+ else preference.addListener(applyTheme);
 })();
 </script>
 
