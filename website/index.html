@@ -1036,4 +1036,65 @@ a:focus-visible,button:focus-visible{outline-color:var(--gold)!important}
 @media(max-width:800px){#verified .verified-intro{grid-template-columns:1fr!important;gap:20px!important}#verified .verified-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}#verified .verified-card:last-child{grid-column:1/-1!important}#verified .verified-card:last-child .verified-art{height:160px!important}}
 @media(max-width:560px){#verified{padding:65px 0!important}#verified .verified-grid{grid-template-columns:1fr!important}#verified .verified-card:last-child{grid-column:auto!important}#verified .verified-art{height:170px!important}#verified .verified-bottom{grid-template-columns:1fr!important;gap:17px!important;padding:17px!important}#verified .verified-intro h2{font-size:44px!important}}
 </style>
+<style id="vantex-standard-section-only-fix">
+/* The VANTEX standard only — leave the proof-of-partnership section untouched. */
+.statement{
+ position:relative!important;
+ background:#241416!important;
+ background-image:none!important;
+ color:#F4ECE1!important;
+ border:0!important;
+ padding:64px 0!important;
+ margin:0!important;
+ overflow:visible!important;
+}
+.statement::before{
+ content:""!important;
+ position:absolute!important;
+ z-index:0!important;
+ left:0!important;right:0!important;top:0!important;
+ height:160px!important;
+ transform:translateY(-100%)!important;
+ background:linear-gradient(to bottom,#EBE0D2 0%,#B9A198 38%,#6B4A49 72%,#241416 100%)!important;
+ pointer-events:none!important;
+}
+.statement::after{content:none!important;display:none!important}
+.statement .statement-in{
+ position:relative!important;
+ z-index:1!important;
+ width:var(--wrap-width, min(1200px, calc(100% - 48px)))!important;
+ max-width:1200px!important;
+ margin-left:auto!important;margin-right:auto!important;
+ padding:0!important;
+ background:transparent!important;
+ border:0!important;
+ box-shadow:none!important;
+}
+.statement .statement-in,
+.statement .statement-in *{
+ opacity:1!important;
+}
+.statement .statement-in *{
+ background-color:transparent!important;
+ box-shadow:none!important;
+}
+.statement .statement-in *::before,
+.statement .statement-in *::after{
+ content:none!important;
+ display:none!important;
+}
+.statement .kicker{color:#B99A64!important}
+.statement h2,
+.statement blockquote,
+.statement blockquote span{color:#F4ECE1!important}
+.statement p{color:#C4B5AA!important;opacity:1!important}
+#verified{border-top:0!important}
+@media(max-width:1200px){
+ .statement .statement-in{width:calc(100% - 48px)!important}
+}
+@media(max-width:600px){
+ .statement{padding:64px 0!important}
+ .statement .statement-in{width:calc(100% - 36px)!important;grid-template-columns:1fr!important;gap:18px!important}
+}
+</style>
 </body></html>
