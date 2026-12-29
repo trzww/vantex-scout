@@ -1062,8 +1062,8 @@ a:focus-visible,button:focus-visible{outline-color:var(--gold)!important}
 .statement .statement-in{
  position:relative!important;
  z-index:1!important;
- width:var(--wrap-width, min(1200px, calc(100% - 48px)))!important;
- max-width:1200px!important;
+ width:min(var(--max),calc(100% - 48px))!important;
+ max-width:none!important;
  margin-left:auto!important;margin-right:auto!important;
  padding:0!important;
  background:transparent!important;
