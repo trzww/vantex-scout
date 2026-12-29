@@ -941,6 +941,107 @@ html[data-theme="dark"] body .creator-actions a.secondary{color:#D9667A!importan
 html[data-theme="dark"] body .product-tab{color:#cbbdb7!important}
 html[data-theme="dark"] body .product-tab[aria-selected="true"]{color:#F5EDE6!important}
 
+
+/* VANTEX blended colour treatment — soft transitions, no hard colour blocks */
+html[data-theme="light"] body{
+ background:linear-gradient(180deg,#FAF6F1 0%,#F8F1EA 34%,#F3EAE1 68%,#FAF6F1 100%)!important;
+}
+html[data-theme="light"] header{
+ background:rgba(250,246,241,.88)!important;
+ backdrop-filter:blur(16px);
+}
+html[data-theme="light"] .hero,
+html[data-theme="light"] .section,
+html[data-theme="light"] .closing,
+html[data-theme="light"] .foot{
+ background:transparent!important;
+}
+html[data-theme="light"] .creator-directory,
+html[data-theme="light"] .ticker{
+ background:linear-gradient(115deg,#F1E9E0 0%,#F6EFE8 48%,#F1E9E0 100%)!important;
+}
+html[data-theme="light"] .statement{
+ background:linear-gradient(115deg,#F1E9E0 0%,#EDE1D8 52%,#F5EDE5 100%)!important;
+}
+html[data-theme="light"] .product,
+html[data-theme="light"] .creator-card,
+html[data-theme="light"] .audience,
+html[data-theme="light"] .plan-card,
+html[data-theme="light"] .category-detail{
+ background:linear-gradient(145deg,rgba(255,252,248,.94),rgba(241,233,224,.94))!important;
+ border-color:#e5d8cc!important;
+ box-shadow:0 16px 42px rgba(74,37,28,.055)!important;
+}
+html[data-theme="light"] .match{
+ background:linear-gradient(100deg,#FAF6F1,#F5EDE5)!important;
+}
+html[data-theme="light"] .signup-overlay{
+ background:linear-gradient(125deg,#FAF6F1 0%,#F1E9E0 100%)!important;
+}
+html[data-theme="light"] .signup-story{
+ background:radial-gradient(ellipse at 15% 85%,rgba(184,151,90,.15),transparent 48%),linear-gradient(145deg,#F1E9E0,#FAF6F1)!important;
+}
+html[data-theme="light"] .signup-main{
+ background:radial-gradient(ellipse at 90% 10%,rgba(128,0,32,.055),transparent 40%),linear-gradient(135deg,#FAF6F1,#F4ECE4)!important;
+}
+html[data-theme="light"] .signup-content{
+ background:linear-gradient(145deg,#fffdfa,#fff)!important;
+ border-color:#fff!important;
+ box-shadow:0 24px 65px rgba(65,30,24,.09)!important;
+}
+html[data-theme="dark"] body{
+ background:linear-gradient(180deg,#140C0E 0%,#1A1013 42%,#140C0E 100%)!important;
+}
+html[data-theme="dark"] header{
+ background:rgba(20,12,14,.88)!important;
+ backdrop-filter:blur(16px);
+}
+html[data-theme="dark"] .hero,
+html[data-theme="dark"] .section,
+html[data-theme="dark"] .closing,
+html[data-theme="dark"] .foot{
+ background:transparent!important;
+}
+html[data-theme="dark"] .creator-directory,
+html[data-theme="dark"] .ticker{
+ background:linear-gradient(115deg,#211417 0%,#26171B 50%,#211417 100%)!important;
+}
+html[data-theme="dark"] .statement{
+ background:linear-gradient(115deg,#211417 0%,#2B171D 52%,#211417 100%)!important;
+}
+html[data-theme="dark"] .product,
+html[data-theme="dark"] .creator-card,
+html[data-theme="dark"] .audience,
+html[data-theme="dark"] .plan-card,
+html[data-theme="dark"] .category-detail{
+ background:linear-gradient(145deg,#28191D,#211417)!important;
+ border-color:#493238!important;
+ box-shadow:0 18px 48px rgba(0,0,0,.18)!important;
+}
+html[data-theme="dark"] .match{
+ background:linear-gradient(100deg,#211417,#2A191E)!important;
+}
+html[data-theme="dark"] .signup-overlay{
+ background:linear-gradient(125deg,#140C0E 0%,#211417 100%)!important;
+}
+html[data-theme="dark"] .signup-story{
+ background:radial-gradient(ellipse at 15% 85%,rgba(201,168,106,.09),transparent 48%),linear-gradient(145deg,#211417,#140C0E)!important;
+}
+html[data-theme="dark"] .signup-main{
+ background:radial-gradient(ellipse at 90% 10%,rgba(217,102,122,.09),transparent 40%),linear-gradient(135deg,#140C0E,#211417)!important;
+}
+html[data-theme="dark"] .signup-content{
+ background:linear-gradient(145deg,#2A191E,#211417)!important;
+ border-color:#493238!important;
+ box-shadow:0 24px 65px rgba(0,0,0,.24)!important;
+}
+html[data-theme] .product,
+html[data-theme] .creator-card,
+html[data-theme] .audience,
+html[data-theme] .plan-card,
+html[data-theme] .signup-content{
+ transition:background .3s ease,border-color .3s ease,box-shadow .3s ease;
+}
 </style>
 <script id="vantex-auto-theme-script">
 (() => {
