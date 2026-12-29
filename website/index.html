@@ -143,7 +143,7 @@ h1 span{color:#ef7d87}
 .signup-switch{color:#686e77}
 .signup-switch button{color:#b8323d}
 .signup-legal{border-color:#e5e6e9;color:#858a92}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1)}
+.reveal{opacity:1;transform:none;transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1)}
 .reveal.reveal-delay-1{transition-delay:.1s}.reveal.reveal-delay-2{transition-delay:.2s}
 .reveal.is-visible{opacity:1;transform:translateY(0)}
 @media(max-width:900px){.product{transform:none!important;transition:box-shadow .2s ease}.hero{min-height:0}}
@@ -249,6 +249,7 @@ header,.section,.closing,.foot{background:linear-gradient(115deg,#08090b 0%,#100
 @media(max-width:390px){.signup-content{padding:20px 15px}.signup-topline span{font-size:7px;letter-spacing:.8px}.signup-role{min-height:74px}}
 </style>
 <style id="vantex-warm-palette">
+@media (prefers-color-scheme: light) {
 /* VANTEX warm cream, beige and burgundy palette */
 :root{color-scheme:light;--ink:#221C1C;--muted:#746966;--line:#e2d7cc;--soft:#F1E9E0;--accent:#800020;--vantex-cream:#FAF6F1;--vantex-beige:#F1E9E0;--vantex-wine:#5C0017;--vantex-gold:#B8975A}
 html,body{background:#FAF6F1!important;color:#221C1C!important}
@@ -313,6 +314,8 @@ html[data-theme="dark"] .verified-section{background:radial-gradient(ellipse at 
 html[data-theme="dark"] .verified-intro h2 span{color:#D9667A}html[data-theme="dark"] .verified-copy>p{color:#cbbdb7}html[data-theme="dark"] .verified-standard{background:rgba(40,25,29,.7);border-color:#493238}html[data-theme="dark"] .verified-standard strong,html[data-theme="dark"] .verified-meta strong,html[data-theme="dark"] .verified-bottom strong{color:#F5EDE6}html[data-theme="dark"] .verified-standard small,html[data-theme="dark"] .verified-meta span,html[data-theme="dark"] .verified-proof,html[data-theme="dark"] .verified-bottom small,html[data-theme="dark"] .verified-disclaimer{color:#cbbdb7}html[data-theme="dark"] .verified-card{background:linear-gradient(145deg,#28191D,#211417);border-color:#493238}html[data-theme="dark"] .verified-card-top{color:#cbbdb7}html[data-theme="dark"] .demo-label{background:#39242a;color:#e7b9c1}html[data-theme="dark"] .verified-bottom{background:rgba(40,25,29,.52);border-color:#493238}html[data-theme="dark"] .verified-bottom>div>span{color:#D9667A}
 @media(max-width:800px){.verified-intro{grid-template-columns:1fr;gap:20px}.verified-grid{grid-template-columns:1fr 1fr}.verified-card:last-child{grid-column:1/-1}.verified-card:last-child .verified-art{height:160px}}
 @media(max-width:560px){.verified-section{padding:65px 0}.verified-grid{grid-template-columns:1fr}.verified-card:last-child{grid-column:auto}.verified-art{height:170px}.verified-bottom{grid-template-columns:1fr;gap:17px;padding:17px}.verified-intro h2{font-size:44px}}
+
+}
 </style>
 </head>
 <body>
