@@ -309,7 +309,7 @@ a:focus-visible,button:focus-visible{outline-color:#B8975A!important}
 <body>
 <header class="wrap">
 <a class="brand" href="#" aria-label="VANTEX home"><span class="mark" aria-hidden="true"></span><span class="wordmark">VANTEX</span></a>
-<nav class="nav"><a href="#marketplace">The marketplace</a><a href="#brands">For brands</a><a href="#creators">For creators</a><a href="#pricing">Plans</a></nav>
+<nav class="nav"><a href="#marketplace">The marketplace</a><a href="#brands">For brands</a><a href="#creators">For creators</a><a href="#verified">Verified work</a><a href="#pricing">Plans</a></nav>
 <div class="header-actions"><div class="theme-switch" role="group" aria-label="Choose appearance"><button type="button" data-theme-choice="light" aria-pressed="false">☀ Light</button><button type="button" data-theme-choice="dark" aria-pressed="false">☾ Night</button></div><button class="nav-cta" type="button" data-open-signup>Join VANTEX <span>↗</span></button></div>
 </header>
 <main>
@@ -367,6 +367,43 @@ a:focus-visible,button:focus-visible{outline-color:#B8975A!important}
 </div>
 </section>
 <section class="statement"><div class="wrap section statement-in"><div><div class="kicker">The VANTEX standard</div><h2>Every detail.<br>Out in the open.</h2></div><div><blockquote>Good partnerships aren't luck.<br><span>They're built on clarity.</span></blockquote><p>Campaign scope, deliverables, deadlines, agreed prices, and progress should never be left to guesswork. VANTEX is being built to keep both sides aligned from the first conversation through completion.</p></div></div></section>
+<section class="verified-section" id="verified">
+ <div class="wrap verified-wrap">
+  <div class="verified-intro">
+   <div>
+    <div class="kicker">VANTEX / PROOF OF PARTNERSHIP</div>
+    <h2>Real work.<br><span>Recognised.</span></h2>
+   </div>
+   <div class="verified-copy">
+    <p>Follower counts tell only part of the story. We want brands to see the work creators have actually delivered — and the partnerships that can stand behind it.</p>
+    <div class="verified-standard"><span class="verified-mark">✓</span><div><strong>Verified by VANTEX</strong><small>Reserved for collaborations reviewed with supporting evidence.</small></div></div>
+   </div>
+  </div>
+  <div class="verified-grid">
+   <article class="verified-card">
+    <div class="verified-card-top"><span>CAMPAIGN RECORD / 01</span><span class="demo-label">DEMO EXAMPLE</span></div>
+    <div class="verified-art verified-art-cafe"><span>LOCAL HOSPITALITY</span><strong>Made to<br>be shared.</strong><small>CAMPAIGN VISUAL / CONCEPT</small></div>
+    <div class="verified-card-body"><div class="verified-meta"><span>BRAND CATEGORY</span><strong>Café & hospitality</strong></div><div class="verified-meta"><span>CREATOR DELIVERABLES</span><strong>Short-form video · Story coverage</strong></div><div class="verified-proof"><span class="proof-dot"></span><span>Evidence to review: published content + brand confirmation</span></div></div>
+   </article>
+   <article class="verified-card">
+    <div class="verified-card-top"><span>CAMPAIGN RECORD / 02</span><span class="demo-label">DEMO EXAMPLE</span></div>
+    <div class="verified-art verified-art-fitness"><span>FITNESS & WELLNESS</span><strong>Built around<br>real routines.</strong><small>CAMPAIGN VISUAL / CONCEPT</small></div>
+    <div class="verified-card-body"><div class="verified-meta"><span>BRAND CATEGORY</span><strong>Fitness & wellness</strong></div><div class="verified-meta"><span>CREATOR DELIVERABLES</span><strong>Product feature · Event coverage</strong></div><div class="verified-proof"><span class="proof-dot"></span><span>Evidence to review: campaign links + deliverable check</span></div></div>
+   </article>
+   <article class="verified-card">
+    <div class="verified-card-top"><span>CAMPAIGN RECORD / 03</span><span class="demo-label">DEMO EXAMPLE</span></div>
+    <div class="verified-art verified-art-auto"><span>AUTOMOTIVE</span><strong>More than<br>just a view.</strong><small>CAMPAIGN VISUAL / CONCEPT</small></div>
+    <div class="verified-card-body"><div class="verified-meta"><span>BRAND CATEGORY</span><strong>Automotive</strong></div><div class="verified-meta"><span>CREATOR DELIVERABLES</span><strong>Feature reel · Photo set</strong></div><div class="verified-proof"><span class="proof-dot"></span><span>Evidence to review: live post + brand approval</span></div></div>
+   </article>
+  </div>
+  <div class="verified-bottom">
+   <div><span>01</span><strong>Creator submits proof</strong><small>Links, screenshots and agreed deliverables.</small></div>
+   <div><span>02</span><strong>Brand confirms the work</strong><small>The business confirms the collaboration.</small></div>
+   <div><span>03</span><strong>VANTEX reviews it</strong><small>Only approved records earn the verification mark.</small></div>
+  </div>
+  <p class="verified-disclaimer">Illustrative examples only — these are not real campaigns or currently verified creators. VANTEX verification is a proposed review standard, not yet an active service.</p>
+ </div>
+</section>
 <section class="wrap section">
 <div class="section-head"><div class="kicker">How it starts</div><h2>From first match to finished campaign.</h2><p>We’re starting hands-on in Qatar, learning from real campaigns, and building the platform around what both sides actually need.</p></div>
 <div class="flow"><article><div class="n">01 / DISCOVER</div><h3>Show us what you need.</h3><p>Brands share their goals. Creators and promoters share what makes their audience unique.</p></article><article><div class="n">02 / MATCH</div><h3>Find the right partnership.</h3><p>We bring the right people together and make sure expectations are clear before work begins.</p></article><article><div class="n">03 / DELIVER</div><h3>Make the collaboration count.</h3><p>Keep deliverables, deadlines, and progress organised through the campaign.</p></article></div>
@@ -1042,6 +1079,14 @@ html[data-theme] .plan-card,
 html[data-theme] .signup-content{
  transition:background .3s ease,border-color .3s ease,box-shadow .3s ease;
 }
+
+/* Verified collaborations — proof-led showcase */
+.verified-section{padding:94px 0 86px;position:relative;overflow:hidden;border-block:1px solid rgba(128,0,32,.09);background:radial-gradient(ellipse at 82% 8%,rgba(128,0,32,.07),transparent 38%),linear-gradient(135deg,rgba(241,233,224,.72),rgba(250,246,241,.3))}
+.verified-intro{display:grid;grid-template-columns:1fr .8fr;gap:60px;align-items:end;margin-bottom:34px}.verified-intro h2{font-size:clamp(42px,5vw,62px);line-height:1.03;letter-spacing:-2px;font-weight:600;margin:14px 0 0}.verified-intro h2 span{color:#800020}.verified-copy>p{max-width:470px;color:#62585a;font-size:15px;line-height:1.8;margin:0 0 22px}.verified-standard{display:flex;align-items:center;gap:12px;padding:13px 15px;border:1px solid rgba(128,0,32,.18);border-radius:8px;background:rgba(255,252,248,.56);max-width:390px}.verified-mark{width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:#800020;color:#fff;font-weight:700}.verified-standard strong,.verified-standard small{display:block}.verified-standard strong{font-size:12px}.verified-standard small{font-size:10px;color:#76686a;margin-top:2px}.verified-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.verified-card{overflow:hidden;border:1px solid rgba(98,61,57,.13);border-radius:10px;background:rgba(255,252,248,.78);box-shadow:0 14px 36px rgba(74,37,28,.055)}.verified-card-top{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:15px 16px;font-size:9px;letter-spacing:.8px;color:#76686a}.demo-label{padding:4px 7px;border-radius:20px;background:#eee3d9;color:#6f4b48;font-size:8px;font-weight:700}.verified-art{height:185px;padding:19px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;position:relative;isolation:isolate;overflow:hidden}.verified-art:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(120deg,rgba(20,12,14,.72),rgba(20,12,14,.08))}.verified-art-cafe{background:radial-gradient(circle at 78% 30%,#c89a72 0 8%,transparent 9%),linear-gradient(130deg,#3b211e,#a16b4f 58%,#d4b79b)}.verified-art-fitness{background:radial-gradient(ellipse at 78% 70%,#b6a58b 0 15%,transparent 16%),linear-gradient(130deg,#172c2b,#54736a 58%,#b1b49a)}.verified-art-auto{background:radial-gradient(ellipse at 80% 65%,#a9a5a0 0 14%,transparent 15%),linear-gradient(130deg,#18191d,#4a4546 55%,#a66d64)}.verified-art>span{font-size:9px;letter-spacing:1.5px}.verified-art strong{font-size:29px;line-height:1.05;letter-spacing:-.8px}.verified-art small{font-size:8px;letter-spacing:1px;opacity:.75}.verified-card-body{padding:16px}.verified-meta{display:flex;flex-direction:column;gap:4px;margin-bottom:13px}.verified-meta span{font-size:8px;letter-spacing:1px;color:#8a7776}.verified-meta strong{font-size:12px;font-weight:600}.verified-proof{display:flex;gap:8px;align-items:flex-start;padding-top:12px;border-top:1px solid rgba(98,61,57,.12);font-size:10px;line-height:1.5;color:#6f5e5e}.proof-dot{flex:0 0 7px;width:7px;height:7px;margin-top:4px;border-radius:50%;background:#b8975a}.verified-bottom{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px;padding:20px;border:1px solid rgba(128,0,32,.12);border-radius:9px;background:rgba(255,252,248,.42)}.verified-bottom>div{display:grid;grid-template-columns:27px 1fr;column-gap:9px;align-content:start}.verified-bottom>div>span{grid-row:span 2;color:#800020;font-size:11px;font-weight:700}.verified-bottom strong{font-size:11px}.verified-bottom small{font-size:10px;color:#786b69;line-height:1.5;margin-top:3px}.verified-disclaimer{margin:16px 0 0;color:#887b78;font-size:10px;line-height:1.6}
+html[data-theme="dark"] .verified-section{background:radial-gradient(ellipse at 82% 8%,rgba(217,102,122,.09),transparent 38%),linear-gradient(135deg,rgba(33,20,23,.8),rgba(20,12,14,.35));border-color:rgba(217,102,122,.12)}
+html[data-theme="dark"] .verified-intro h2 span{color:#D9667A}html[data-theme="dark"] .verified-copy>p{color:#cbbdb7}html[data-theme="dark"] .verified-standard{background:rgba(40,25,29,.7);border-color:#493238}html[data-theme="dark"] .verified-standard strong,html[data-theme="dark"] .verified-meta strong,html[data-theme="dark"] .verified-bottom strong{color:#F5EDE6}html[data-theme="dark"] .verified-standard small,html[data-theme="dark"] .verified-meta span,html[data-theme="dark"] .verified-proof,html[data-theme="dark"] .verified-bottom small,html[data-theme="dark"] .verified-disclaimer{color:#cbbdb7}html[data-theme="dark"] .verified-card{background:linear-gradient(145deg,#28191D,#211417);border-color:#493238}html[data-theme="dark"] .verified-card-top{color:#cbbdb7}html[data-theme="dark"] .demo-label{background:#39242a;color:#e7b9c1}html[data-theme="dark"] .verified-bottom{background:rgba(40,25,29,.52);border-color:#493238}html[data-theme="dark"] .verified-bottom>div>span{color:#D9667A}
+@media(max-width:800px){.verified-intro{grid-template-columns:1fr;gap:20px}.verified-grid{grid-template-columns:1fr 1fr}.verified-card:last-child{grid-column:1/-1}.verified-card:last-child .verified-art{height:160px}}
+@media(max-width:560px){.verified-section{padding:65px 0}.verified-grid{grid-template-columns:1fr}.verified-card:last-child{grid-column:auto}.verified-art{height:170px}.verified-bottom{grid-template-columns:1fr;gap:17px;padding:17px}.verified-intro h2{font-size:44px}}
 </style>
 <script id="vantex-auto-theme-script">
 (() => {
