@@ -1087,6 +1087,61 @@ html[data-theme="dark"] .verified-section{background:radial-gradient(ellipse at 
 html[data-theme="dark"] .verified-intro h2 span{color:#D9667A}html[data-theme="dark"] .verified-copy>p{color:#cbbdb7}html[data-theme="dark"] .verified-standard{background:rgba(40,25,29,.7);border-color:#493238}html[data-theme="dark"] .verified-standard strong,html[data-theme="dark"] .verified-meta strong,html[data-theme="dark"] .verified-bottom strong{color:#F5EDE6}html[data-theme="dark"] .verified-standard small,html[data-theme="dark"] .verified-meta span,html[data-theme="dark"] .verified-proof,html[data-theme="dark"] .verified-bottom small,html[data-theme="dark"] .verified-disclaimer{color:#cbbdb7}html[data-theme="dark"] .verified-card{background:linear-gradient(145deg,#28191D,#211417);border-color:#493238}html[data-theme="dark"] .verified-card-top{color:#cbbdb7}html[data-theme="dark"] .demo-label{background:#39242a;color:#e7b9c1}html[data-theme="dark"] .verified-bottom{background:rgba(40,25,29,.52);border-color:#493238}html[data-theme="dark"] .verified-bottom>div>span{color:#D9667A}
 @media(max-width:800px){.verified-intro{grid-template-columns:1fr;gap:20px}.verified-grid{grid-template-columns:1fr 1fr}.verified-card:last-child{grid-column:1/-1}.verified-card:last-child .verified-art{height:160px}}
 @media(max-width:560px){.verified-section{padding:65px 0}.verified-grid{grid-template-columns:1fr}.verified-card:last-child{grid-column:auto}.verified-art{height:170px}.verified-bottom{grid-template-columns:1fr;gap:17px;padding:17px}.verified-intro h2{font-size:44px}}
+
+/* VANTEX floating glass navigation — inspiration translated to our own identity */
+header.wrap{
+ position:sticky;
+ top:12px;
+ z-index:100;
+ width:min(var(--max),calc(100% - 48px));
+ min-height:68px;
+ height:auto;
+ margin:12px auto 0;
+ padding:9px 17px 9px 20px;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:18px;
+ border:1px solid rgba(128,0,32,.13);
+ border-radius:999px;
+ background:rgba(250,246,241,.78);
+ box-shadow:0 12px 34px rgba(42,18,20,.09),inset 0 1px rgba(255,255,255,.58);
+ backdrop-filter:blur(20px) saturate(145%);
+ -webkit-backdrop-filter:blur(20px) saturate(145%);
+ transition:box-shadow .22s ease,border-color .22s ease,background .22s ease;
+}
+header.wrap .brand{flex:0 0 auto}
+header.wrap .nav{display:flex;align-items:center;justify-content:center;gap:clamp(13px,2vw,25px);white-space:nowrap}
+header.wrap .nav a{font-size:12px;font-weight:550;transition:color .18s ease}
+header.wrap .header-actions{flex:0 0 auto;gap:9px}
+header.wrap .theme-switch{border-radius:999px;padding:3px}
+header.wrap .theme-switch button{border-radius:999px;padding:7px 9px}
+header.wrap .nav-cta{border-radius:999px;padding:11px 16px;white-space:nowrap}
+html[data-theme="light"] header.wrap{background:rgba(250,246,241,.78)!important;border-color:rgba(128,0,32,.14)!important;box-shadow:0 12px 34px rgba(42,18,20,.09),inset 0 1px rgba(255,255,255,.62)}
+html[data-theme="dark"] header.wrap{background:rgba(25,14,18,.76)!important;border-color:rgba(217,102,122,.18)!important;box-shadow:0 14px 38px rgba(0,0,0,.25),inset 0 1px rgba(255,255,255,.045)}
+html[data-theme="dark"] header.wrap .nav{color:#d6c8ca}
+html[data-theme="dark"] header.wrap .nav a:hover{color:#D9667A}
+html[data-theme="dark"] header.wrap .theme-switch{background:rgba(255,255,255,.055);border-color:rgba(217,102,122,.2)}
+@media(max-width:900px){
+ header.wrap{gap:12px;padding-left:16px;padding-right:12px}
+ header.wrap .nav{gap:12px}
+ header.wrap .nav a{font-size:11px}
+}
+@media(max-width:760px){
+ header.wrap{top:8px;width:calc(100% - 28px);margin-top:8px;min-height:62px;padding:8px 10px 8px 15px;gap:8px}
+ header.wrap .nav{display:none}
+ header.wrap .header-actions{gap:6px}
+ header.wrap .theme-switch button{padding:7px 8px;font-size:10px}
+ header.wrap .nav-cta{padding:10px 12px;font-size:11px}
+}
+@media(max-width:390px){
+ header.wrap{width:calc(100% - 20px);padding-left:12px;padding-right:8px}
+ header.wrap .wordmark{font-size:14px;letter-spacing:1.5px}
+ header.wrap .theme-switch button{padding:6px;font-size:9px}
+ header.wrap .nav-cta{padding:9px 10px;font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){header.wrap{transition:none}}
+
 </style>
 <script id="vantex-auto-theme-script">
 (() => {
